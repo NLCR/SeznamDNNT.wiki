@@ -17,9 +17,13 @@ viz: http://skc.nkp.cz/
 _Vzhledem k tomu, že data jsou neúplná, očekává se v příštích verzích práce na integrací s registrem digitalizace._  
 
 
-# Role v aplikaci 
- 
+## Role v aplikaci 
+Ve stávající verzi systém rozeznává 3 role a to: **uživatel**, **kurátor** a **administrátor**. 
 
+System ve verzi 0.1 rozeznava 3 role a to  bezny uzivatel, kurátor a administrator.   
+Uzivatel je kdokoliv, kdo se registruje pres registracni formular do systemu. Může to být fyzická nebo právnická osoba. 
+V případě právnické osoby je vyžadován konktakt na kontaktní osobu. 
+## Uživatelské  
 
 
 
