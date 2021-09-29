@@ -23,7 +23,8 @@ Ve stávající verzi systém rozeznává 3 role a to: **uživatel**, **kurátor
 System ve verzi 0.1 rozeznava 3 role a to  bezny uzivatel, kurátor a administrator.   
 Uzivatel je kdokoliv, kdo se registruje pres registracni formular do systemu. Může to být fyzická nebo právnická osoba. 
 V případě právnické osoby je vyžadován konktakt na kontaktní osobu. 
-## Uživatelské  
+
+## Uživatelské  scénáře
 
 
 
