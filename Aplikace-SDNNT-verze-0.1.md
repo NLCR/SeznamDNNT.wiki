@@ -1,6 +1,6 @@
-## Aplikace SDNNT verze 0.1 
+# Aplikace SDNNT verze 0.1 
 
-Cílem aplikace je umožnit knihovnám, institucím, uživatelům :
+Cílem aplikace je umožnit knihovnám, institucím, uživatelům, nositelům autorských práv :
 
  1) Nahlížet do aktuálního seznamu děl nedostupných na trhu 
  2) Podávat návrhy na zařazení a výzvy k vyřezení ze seznamu (Pouze registrovaní uživatelé, případně instituce) 
@@ -10,6 +10,16 @@ Dokument vychází z následujících dokumentů:
 
  1) Analýza řešení
  2) Poznatky, které vyplynuly z implmentace. 
+
+Databáze bibliografických dat na kterých je aplikace postavena je získávána ze souboroného katalogu národní kníhovhny, 
+viz: http://skc.nkp.cz/
+
+_Vzhledem k tomu, že data jsou neúplná, očekává se v příštích verzích práce na integrací s registrem digitalizace._  
+
+
+# Role v aplikaci 
+ 
+
 
 
 
