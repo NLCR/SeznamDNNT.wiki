@@ -1,4 +1,4 @@
-# Aplikace SDNNT verze 1.0 
+# Aplikace SDNNT verze 0.8 
 
 Cílem aplikace je umožnit knihovnám, institucím, uživatelům, nositelům autorských práv :
 
