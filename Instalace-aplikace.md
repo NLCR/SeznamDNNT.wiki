@@ -44,6 +44,37 @@ Takto vytvořený uživatel má uživatelské jméno `admin`, roli `admin` a hes
 Aplikace se dodává ve formě war souboru, stačí tedy do aplikačního serveru tomcat do podadresáře `webapps` nakopírovat soubor `sdnnt.war`
  
 
+# Konfigurační soubor
+
+V home adresáři uživatele pod kterým bude běžet aplikační server tomcat vytvořte podsložku `~/.sdnnt`. V ní by měl ležet konfigurační soubor. příklad konfiguračního souboru je vidět zde: [deafultconfig](https://github.com/NLCR/SeznamDNNT/blob/main/installation/config.json)
+
+## Stručný popis jednotlivých sekcí 
+
+Soubor je rozdělen do dvou částí client a server. V serverové části je třeba nadefinovat následující: 
+* Položka `mail` - Slouží k nastavení přístupu na smtp sever aby aplikace mohla posílat maily při registraci, notifikacích atd..
+* Položky `registration`,`passwordreset`,`resetlink`,`notificationemail`  - Položky slouží k nastavení předmětu při posílání emailů. Vlastnost `content.html` pak říká, zda se má poslat email s možností html či čistě textový. 
+* Položka  `jobs`  - Slouží k nastavení scheduleru pro automatické akce (Například změna stavu nebo posílání notifikací)  
+* Položka  `institutions`  - Poslední položka institutions umožňuje mít předdefinované instituce. Tyto instituce slouží v aplikaci ke scénáři "pověřená osoba", tedy uživatel může podávat žádosti ne svým jménem ale ve jménu organizace ke které je připojený.  Kurátoři vidí pak obě dvě informace. I uživatele i instituci. 
+
+# Šablony pro posílání emailů/registovaní uživatelů/
+
+Pro každou situaci je definována šablona, kterou systém načte, doplní proměnné (používané v šabloně) a zkonstruuje z toho email.  
+Používané proměnné jsou 
+* `{{user}}`  - Uživatelské jméno a příjmení
+* `{{username}}`  - Uživatelské přihlašovací jmnéno
+* `{{token}}`  - Token pro resetování hesla
+
+U rozesílání notifikací pak ještě:
+* `{{nazev}}`  - Název díla
+* `{{identifier}}`  - Identifikátor díla
+* `{{dntstav}}`  - Stav díla
+
+Příklady šablon jsou vidět [zde](https://github.com/NLCR/SeznamDNNT/tree/main/installation/texts)
+
+
+
+
+
 
 
 
