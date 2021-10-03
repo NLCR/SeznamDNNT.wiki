@@ -1,0 +1,5 @@
+Softwarové řešení pro provozování Seznamu děl nedostupných na trhu včetně všech souvisejících agend je vyvíjeno pro Národní knihovnu. Cílem je rychlá přehledná aplikace, která umožní uživatelům provádět potřebném operace z webového rozhraní.
+
+Systém je založený na aktuální verzi vyhledávacího systému Apache SOLR. Ten je využíván jako noSQL databáze a index. Jedná se o řešení z komponent prakticky ověřených na podobném typu dat na projektech produkčně využívaných Národní knihovnou. (digitální knihovna Kramerius, vyhledávání Registru digitalizace, INPROVE). Projekt je vyvíjen jako open source a je veden na GitHubu v repozitáři Národní knihovny.
+
+Jádro systému má aplikační rozhraní, ze kterého vychází webové UI. Stejné API, s plnou funkcionalitou, je dostupné pro integraci s ostatními systémy a službami. Systém poskytuje data prostřednictvím Rest API a také OAI PMH. S pohledu dat je pro SDNNT primárním zdrojem Souborný katalog a na jeho záznamech v kombinaci se stavy dostupnosti je postavena celá logika řešení. Při vývoji uživatelského rozhraní je kladen důraz na jednoduchost použití systému, který je určen jak pro kurátory knihovny, tak pro veřejné uživatele. 
