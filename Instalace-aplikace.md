@@ -71,8 +71,25 @@ U rozesílání notifikací pak ještě:
 
 Příklady šablon jsou vidět [zde](https://github.com/NLCR/SeznamDNNT/tree/main/installation/texts)
 
+# Import dat. 
+
+Indexace dat do serveru SOLR probíhá ve dvou krocích. První se přes OAI stáhne obsah souborného katalogu. Pro to je potřeba spustit na stroji kde je nainstalovaná aplikace následující příkaz: 
+
+`curl http://localhost/sdnnt/api/index/import`
+
+Import trvá delší dobu (v řádu desítek hodin) a po jeho skončení se v logu objeví záznam podobný tomuto:
+
+`cz.inovatika.sdnnt.index.DntAlephImporter.getRecords FINISHED: 8,542,308. reqTime: 16:05:58.633. procTime: 0:16:39.927. solrTime: 1:27:54.444`
 
 
+Další krok je import setu DNT, který je v katalogu již přítomen.  Ten se spustí následujícím příkazem: 
+
+`curl http://localhost/sdnnt/api/index/import_dntall`. Import končí stejným typem hlášky: 
+
+`cz.inovatika.sdnnt.index.DntAlephImporter.getRecords FINISHED: 542,308. reqTime: 1:05:58.633. procTime: 0:01:39.927. solrTime: 0:27:54.444`
+
+
+_Poznámka: Importy dat se mohou spouštět pouze na localhostu. Vzdálený přístup není povolený _
 
 
 
