@@ -18,14 +18,19 @@ _Vzhledem k tomu, že data jsou neúplná, očekává se v příštích verzích
 
 
 ## Role v aplikaci 
-Ve stávající verzi systém rozeznává 3 role a to: **uživatel**, **kurátor** a **administrátor**. 
+Ve stávající verzi systém rozeznává 4 role a to: 
 
-System ve verzi 0.1 rozeznava 3 role a to  bezny uzivatel, kurátor a administrator.   
-Uzivatel je kdokoliv, kdo se registruje pres registracni formular do systemu. Může to být fyzická nebo právnická osoba. 
-V případě právnické osoby je vyžadován konktakt na kontaktní osobu. 
+* **neregistrovaný uživatel** - může jenom prohlížet záznamy zařazené nebo vyřazené z DNNT
 
-## Uživatelské  scénáře
+* **registrovaný uživatel** - Může vyhledávat a prohlížet záznamy, které jsou nebo byly na seznamu SDNNT.  Může vytvářet výzvy k vyřazení, návrhy na zařazení díla. Může si nechat posílat notifikace o změně stavu díla. Pro nahlížení do katalogu a podávání hromadných výzev a návrhů může administrátora požádat o přidělení k přístupu přes API, přidělení klíče a využít API. 
 
+Uživatel se rovněž může přihlásit k jedné nebo více správcovsky předdefinovaných institucí a provádět všechny operace ve jménu této instituce. 
+
+* **knihovna** - Podobná role jako registrovaný uživatel. Rozdíl je v tom, že může prohlížet celý katalog. 
+
+* **kurátor** - Role kurátor umožňuje kurátorskou činnost. (Posuzování a schvalování žádostí dle workflow) 
+
+* **hlavní kurátor** - Stejná jako kurátor s tím rozdílem, že může delegovat výzvy na jiné kurátory
 
 
 
