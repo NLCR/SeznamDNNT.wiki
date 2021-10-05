@@ -75,7 +75,7 @@ Příklady šablon jsou vidět [zde](https://github.com/NLCR/SeznamDNNT/tree/mai
 
 Indexace dat do serveru SOLR probíhá ve dvou krocích. První se přes OAI stáhne obsah souborného katalogu. Pro to je potřeba spustit na stroji kde je nainstalovaná aplikace následující příkaz: 
 
-`curl http://localhost/sdnnt/api/index/full`
+`curl http://localhost:<tomcat_port>/sdnnt/api/index/full`
 
 Import trvá delší dobu (v řádu desítek hodin) a po jeho skončení se v logu objeví záznam podobný tomuto:
 
@@ -84,7 +84,7 @@ Import trvá delší dobu (v řádu desítek hodin) a po jeho skončení se v lo
 
 Další krok je import setu DNT, který je v katalogu již přítomen.  Ten se spustí následujícím příkazem: 
 
-`curl http://localhost/sdnnt/api/index/import_dntall`. Import končí stejným typem hlášky: 
+`curl http://localhost:<tomcat_port>/sdnnt/api/index/import_dntall`. Import končí stejným typem hlášky: 
 
 `cz.inovatika.sdnnt.index.DntAlephImporter.getRecords FINISHED: 542,308. reqTime: 1:05:58.633. procTime: 0:01:39.927. solrTime: 0:27:54.444`
 
