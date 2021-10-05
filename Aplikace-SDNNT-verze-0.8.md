@@ -32,3 +32,5 @@ Ve stávající verzi systém rozeznává 4 role a to:
 
 
 
+
+
