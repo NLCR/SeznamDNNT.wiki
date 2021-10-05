@@ -22,9 +22,7 @@ Ve stávající verzi systém rozeznává 4 role a to:
 
 * **neregistrovaný uživatel** - může jenom prohlížet záznamy zařazené nebo vyřazené z DNNT
 
-* **registrovaný uživatel** - Může vyhledávat a prohlížet záznamy, které jsou nebo byly na seznamu SDNNT.  Může vytvářet výzvy k vyřazení, návrhy na zařazení díla. Může si nechat posílat notifikace o změně stavu díla. Pro nahlížení do katalogu a podávání hromadných výzev a návrhů může administrátora požádat o přidělení k přístupu přes API, přidělení klíče a využít API. 
-
-Uživatel se rovněž může přihlásit k jedné nebo více správcovsky předdefinovaných institucí a provádět všechny operace ve jménu této instituce. 
+* **registrovaný uživatel** - Může vyhledávat a prohlížet záznamy, které jsou nebo byly na seznamu SDNNT.  Může vytvářet výzvy k vyřazení, návrhy na zařazení díla. Může si nechat posílat notifikace o změně stavu díla. Pro nahlížení do katalogu a podávání hromadných výzev a návrhů může administrátora požádat o přidělení k přístupu přes API, přidělení klíče a využít API.  Uživatel se rovněž může přihlásit k jedné nebo více správcovsky předdefinovaných institucí a provádět všechny operace ve jménu této instituce. 
 
 * **knihovna** - Podobná role jako registrovaný uživatel. Rozdíl je v tom, že může prohlížet celý katalog. 
 
