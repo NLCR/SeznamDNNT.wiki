@@ -75,7 +75,7 @@ Příklady šablon jsou vidět [zde](https://github.com/NLCR/SeznamDNNT/tree/mai
 
 Indexace dat do serveru SOLR probíhá ve dvou krocích. První se přes OAI stáhne obsah souborného katalogu. Pro to je potřeba spustit na stroji kde je nainstalovaná aplikace následující příkaz: 
 
-`curl http://localhost/sdnnt/api/index/import`
+`curl http://localhost/sdnnt/api/index/full`
 
 Import trvá delší dobu (v řádu desítek hodin) a po jeho skončení se v logu objeví záznam podobný tomuto:
 
