@@ -84,7 +84,7 @@ Import trvá delší dobu (v řádu desítek hodin) a po jeho skončení se v lo
 
 Další krok je import setu DNT, který je v katalogu již přítomen.  Ten se spustí následujícím příkazem: 
 
-`curl http://localhost:<tomcat_port>/sdnnt/api/index/import_dntall`. Import končí stejným typem hlášky: 
+`curl http://localhost:<tomcat_port>/sdnnt/api/index/import_dntset`. Import končí stejným typem hlášky: 
 
 `cz.inovatika.sdnnt.index.DntAlephImporter.getRecords FINISHED: 542,308. reqTime: 1:05:58.633. procTime: 0:01:39.927. solrTime: 0:27:54.444`
 
