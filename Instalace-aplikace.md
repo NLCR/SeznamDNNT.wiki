@@ -93,10 +93,9 @@ _Poznámka: Importy dat se mohou spouštět pouze na localhostu. Vzdálený př�
 
 
 
+# Smazání dat. 
 
-
-
-
+Pro smazání dat v indexech prosím 
 
 
 
