@@ -95,7 +95,7 @@ _Poznámka: Importy dat se mohou spouštět pouze na localhostu. Vzdálený př�
 
 # Smazání dat v katalogu 
 
-`curl "http://<solr_server>:<solr_port>/solr/sdnnt/update/?commit=true"  -H "Content-Type: text/xml" -d "<delete><query>*:*</query></delete>"`
+`curl "http://<solr_server>:<solr_port>/solr/catalog/update/?commit=true"  -H "Content-Type: text/xml" -d "<delete><query>*:*</query></delete>"`
 
 
 
