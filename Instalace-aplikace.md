@@ -106,11 +106,15 @@ V solru jsou definované následující jádra:
 - users
 - zadost
 
+Z každého z nich je možno smazat data následujícím způsobem 
 
-`curl "http://<solr_server>:<solr_port>/solr/catalog/update/?commit=true"  -H "Content-Type: text/xml" -d "<delete><query>*:*</query></delete>"`
+`curl "http://<solr_server>:<solr_port>/solr/<core>/update/?commit=true"  -H "Content-Type: text/xml" -d "<delete><query>*:*</query></delete>"`
 
+Přičemž proměnná core musí být nahrazena odpovídajícím názvem jádra
 
-# Znovu načtení cores
+# Znovu načtení jádra/jader
+
+Do odpovídající adresářové struktury přehrajte obsah adresáře `solr` z distribučního zipu a v administračním rozhraní serveru SOLR najeďte na položku `Core Admin`, vyberte jádro a zvolte tlačítko `Reload` 
  
 
 
