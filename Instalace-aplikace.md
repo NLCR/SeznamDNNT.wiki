@@ -93,10 +93,25 @@ _Poznámka: Importy dat se mohou spouštět pouze na localhostu. Vzdálený př�
 
 
 
-# Smazání dat v katalogu 
+# Smazání dat v solru catalog/zadosti/ atd.. 
+
+V solru jsou definované následující jádra: 
+
+- autority
+- catalog
+- history
+- imports
+- notifications
+- sdnnt
+- users
+- zadost
+
 
 `curl "http://<solr_server>:<solr_port>/solr/catalog/update/?commit=true"  -H "Content-Type: text/xml" -d "<delete><query>*:*</query></delete>"`
 
+
+# Znovu načtení cores
+ 
 
 
 
