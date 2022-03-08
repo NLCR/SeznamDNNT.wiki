@@ -117,6 +117,13 @@ Přičemž proměnná core musí být nahrazena odpovídajícím názvem jádra
 Do odpovídající adresářové struktury přehrajte obsah adresáře `solr` z distribučního zipu a v administračním rozhraní serveru SOLR najeďte na položku `Core Admin`, vyberte jádro a zvolte tlačítko `Reload` 
  
 
+# Aktualizace dat
+
+## Verze 1.0.3
+
+- Promazání dat z indexu `history`  viz pro
+
+
 
 
 
