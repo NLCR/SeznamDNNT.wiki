@@ -129,10 +129,12 @@ Do odpovídající adresářové struktury přehrajte obsah adresáře `solr` z 
    - Pro díla provázána přes čČNB existuje proces, pro procházení a generování linku do odpovídajícího objektu
    - Proces má následující konfiguraci
 
-```                        "update_aleph_link":{
-                                "type": "alternative_links_update",
-                                "cron": <cron_pattern>
-                        }
+```                        
+{
+"update_aleph_link":{
+   "type": "alternative_links_update",
+    "cron": <cron_pattern>
+}
 ```
 
 
