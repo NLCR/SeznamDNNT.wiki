@@ -125,7 +125,15 @@ Do odpovídající adresářové struktury přehrajte obsah adresáře `solr` z 
 - Promazání dat z indexu `history`  viz [link](#smazání-dat-v-solru-catalogzadosti-atd).
 - Indexace dat ze setu DNT viz [link](#import-dat).
 - Spuštění procesu pro kontrolu děl oproti kramériům.  Viz [Issue 177](https://github.com/NLCR/SeznamDNNT/issues/177#issuecomment-1044594336)
+- Generování alternativního linku do SKC pro díla ze DNT setu. 
+   - Pro díla provázána přes čČNB existuje proces, pro procházení a generování linku do odpovídajícího objektu
+   - Proces má následující konfiguraci
 
+```                        "update_aleph_link":{
+                                "type": "alternative_links_update",
+                                "cron": <cron_pattern>
+                        }
+```
 
 
 
