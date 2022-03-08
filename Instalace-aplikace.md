@@ -121,7 +121,10 @@ Do odpovídající adresářové struktury přehrajte obsah adresáře `solr` z 
 
 ## Verze 1.0.3
 
+- Úprava všech schémat v solr indexu viz [link](#znovu-načtení-jádrajader).
 - Promazání dat z indexu `history`  viz [link](#smazání-dat-v-solru-catalogzadosti-atd).
+- Indexace dat ze setu DNT viz [link](#import-dat).
+- Spuštění procesu pro kontrolu děl oproti kramériům.  Viz [Issue 177](https://github.com/NLCR/SeznamDNNT/issues/177#issuecomment-1044594336)
 
 
 
