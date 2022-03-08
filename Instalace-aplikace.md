@@ -121,7 +121,7 @@ Do odpovídající adresářové struktury přehrajte obsah adresáře `solr` z 
 
 ## Verze 1.0.3
 
-- Promazání dat z indexu `history`  viz pro
+- Promazání dat z indexu `history`  viz [link](#smazání-dat-v-solru-catalogzadosti-atd).
 
 
 
