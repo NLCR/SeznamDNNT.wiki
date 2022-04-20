@@ -14,7 +14,7 @@ Dokument vychází z následujících dokumentů:
 Databáze bibliografických dat na kterých je aplikace postavena je získávána ze souboroného katalogu národní kníhovhny, 
 viz: http://skc.nkp.cz/
 
-_Vzhledem k tomu, že data jsou neúplná, očekává se v příštích verzích práce na integrací s registrem digitalizace._  
+
 
 
 ## Role v aplikaci 
