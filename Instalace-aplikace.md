@@ -18,9 +18,11 @@ Po spuštění serveru by měly být vidět v administrátorském rozhraní nás
 * catalog
 * history
 * imports
+* imports_documents
 * notifications
 * sdnnt
-* user
+* users
+* shibusers
 * zadost
 
 # Příprava administrátorského účtu 
@@ -68,6 +70,7 @@ U rozesílání notifikací pak ještě:
 * `{{nazev}}`  - Název díla
 * `{{identifier}}`  - Identifikátor díla
 * `{{dntstav}}`  - Stav díla
+* `{{license}}`  - Stav díla
 
 Příklady šablon jsou vidět [zde](https://github.com/NLCR/SeznamDNNT/tree/main/installation/texts)
 
