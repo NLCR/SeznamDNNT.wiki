@@ -154,6 +154,7 @@ Do odpovídající adresářové struktury přehrajte obsah adresáře `solr` z 
 - Spuštění procesu pro kontrolu děl oproti kramériům.  Viz [Issue 177](https://github.com/NLCR/SeznamDNNT/issues/177#issuecomment-1044594336)
 - Generování alternativního linku do SKC pro díla ze DNT setu. 
 - Úprava žádostí z důvodu issue [Issue 325](https://github.com/NLCR/SeznamDNNT/issues/325). 
+
    `curl "http://localhost:<port>/api/account/_update_zadost` 
 
 
