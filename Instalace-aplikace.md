@@ -139,4 +139,21 @@ Do odpovídající adresářové struktury přehrajte obsah adresáře `solr` z 
 
 
 
+## Verze 1.0.4.5
+
+- Úprava všech schémat v solr indexu viz [link](#znovu-načtení-jádrajader).
+- Spuštění importu dat  viz [link](#import-dat).
+  * Po importu by měl mít každý nově indexovaný dokument svůj sdnnt indentifikátor.    
+- Promazání dokumentů bez sdnnt indetifikátoru  
+  * Po importu by měl mít každý nově indexovaný dokument svůj sdnnt indentifikátor. Smazané nebo zrušené záznamy z SKC je nemají a mohou se smazat: 
+   `curl "http://<solr_server>:<solr_port>/solr/<core>/update/?commit=true"  -H "Content-Type: text/xml" -d "<delete><query>NOT id_sdnnt:*</query></delete>"`    
+- Indexace dat ze setu DNT viz [link](#import-dat).
+- Spuštění procesu pro kontrolu děl oproti kramériům.  Viz [Issue 177](https://github.com/NLCR/SeznamDNNT/issues/177#issuecomment-1044594336)
+- Generování alternativního linku do SKC pro díla ze DNT setu. 
+- Úprava žádostí z důvodu issue #325. 
+   `curl "http://localhost:<port>/api/account/_update_zadost"  
+
+```
+
+
 
