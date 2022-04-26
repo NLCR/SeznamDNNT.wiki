@@ -50,6 +50,79 @@ Aplikace se dodává ve formě war souboru, stačí tedy do aplikačního server
 
 V home adresáři uživatele pod kterým bude běžet aplikační server tomcat vytvořte podsložku `~/.sdnnt`. V ní by měl ležet konfigurační soubor. příklad konfiguračního souboru je vidět zde: [deafultconfig](https://github.com/NLCR/SeznamDNNT/blob/main/installation/config.json)
 
+# Nastavení logování
+U některých procesů a služeb je pohodlnější, když se logují do samostatných souborů. Toho lze docílit změnou konfigurace pro server tomcat, konkrétně úpravou konfiguračního soboru `<tomcat_home>/conf/logging.properties`.  Většinou se jedná  o definici nového handleru a ůpravu logerů, tak aby využívaly nový handler využívaly.
+
+
+## Změny logování harvestů
+
+1. Do řádku handlers přidat nový handler pro harvest procesy. Například: 
+
+<pre>
+handlers = 1catalina.org.apache.juli.AsyncFileHandler, 2localhost.org.apache.juli.AsyncFileHandler, 3manager.org.apache.juli.AsyncFileHandler, 4host-manager.org.apache.juli.AsyncFileHandler, <b>5harvest.org.apache.juli.AsyncFileHandler</b>
+</pre>
+
+2. Konfigurace handleru
+
+```
+5harvest.org.apache.juli.AsyncFileHandler.level = FINE
+5harvest.org.apache.juli.AsyncFileHandler.directory = ${catalina.base}/logs
+5harvest.org.apache.juli.AsyncFileHandler.prefix = harvest.
+5harvest.org.apache.juli.AsyncFileHandler.maxDays = 90
+5harvest.org.apache.juli.AsyncFileHandler.encoding = UTF-8
+```
+
+3. Konfigurace loggerů
+
+Na konec konfiguračního souboru přidat následující:
+
+```
+cz.inovatika.sdnnt.index.OAIHarvester.handlers=5harvest.org.apache.juli.AsyncFileHandler
+cz.inovatika.sdnnt.index.OAIHarvester.useParentHandlers=true
+cz.inovatika.sdnnt.index.DntAlephImporter.handlers=5harvest.org.apache.juli.AsyncFileHandler
+cz.inovatika.sdnnt.index.DntAlephImporter.useParentHandlers=true
+cz.inovatika.sdnnt.index.utils.handlers=5harvest.org.apache.juli.AsyncFileHandler
+cz.inovatika.sdnnt.index.utils.useParentHandlers=true
+```
+ 
+## Logování procesu vyřazování a kontrola proti krameriům
+
+1. Přidat handlery 
+`7pxkram.org.apache.juli.AsyncFileHandler,8pxyear.org.apache.juli.AsyncFileHandler`
+
+2. Konfigurace handlerů
+
+```
+7pxkram.org.apache.juli.AsyncFileHandler.level = FINE
+7pxkram.org.apache.juli.AsyncFileHandler.directory = ${catalina.base}/logs
+7pxkram.org.apache.juli.AsyncFileHandler.prefix = pxkram.
+7pxkram.org.apache.juli.AsyncFileHandler.maxDays = 10
+7pxkram.org.apache.juli.AsyncFileHandler.encoding = UTF-8
+
+8pxyear.org.apache.juli.AsyncFileHandler.level = FINE
+8pxyear.org.apache.juli.AsyncFileHandler.directory = ${catalina.base}/logs
+8pxyear.org.apache.juli.AsyncFileHandler.prefix = pxyear.
+8pxyear.org.apache.juli.AsyncFileHandler.maxDays = 10
+8pxyear.org.apache.juli.AsyncFileHandler.encoding = UTF-8
+```
+
+3. Konfigurace loggerů
+
+```
+cz.inovatika.sdnnt.services.impl.AbstractPXService.handlers=8pxyear.org.apache.juli.AsyncFileHandler
+cz.inovatika.sdnnt.services.impl.AbstractPXService.useParentHandlers=true
+
+cz.inovatika.sdnnt.services.PXYearService.handlers=8pxyear.org.apache.juli.AsyncFileHandler
+cz.inovatika.sdnnt.services.PXYearService.useParentHandlers=true
+
+cz.inovatika.sdnnt.services.PXKrameriusService.handlers=7pxkram.org.apache.juli.AsyncFileHandler
+cz.inovatika.sdnnt.services.PXKrameriusService.useParentHandlers=true
+```
+
+
+
+
+
 ## Stručný popis jednotlivých sekcí 
 
 Soubor je rozdělen do dvou částí client a server. V serverové části je třeba nadefinovat následující: 
