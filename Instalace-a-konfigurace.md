@@ -59,7 +59,7 @@ U některých procesů a služeb je pohodlnější, když se logují do samostat
 1. Do řádku handlers přidat nový handler pro harvest procesy. Například: 
 
 <pre>
-handlers = 1catalina.org.apache.juli.AsyncFileHandler, 2localhost.org.apache.juli.AsyncFileHandler, 3manager.org.apache.juli.AsyncFileHandler, 4host-manager.org.apache.juli.AsyncFileHandler, <b>5harvest.org.apache.juli.AsyncFileHandler</b>
+handlers = 1catalina.org.apache.juli.AsyncFileHandler, 2localhost.., 4host-manager.org.apache.juli.AsyncFileHandler, <b>5harvest.org.apache.juli.AsyncFileHandler</b>
 </pre>
 
 2. Konfigurace handleru
