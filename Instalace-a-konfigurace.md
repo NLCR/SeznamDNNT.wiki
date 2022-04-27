@@ -88,7 +88,10 @@ cz.inovatika.sdnnt.index.utils.useParentHandlers=true
 ## Logování procesu vyřazování a kontrola proti krameriům
 
 1. Přidat handlery 
-`handlers = ...,7pxkram.org.apache.juli.AsyncFileHandler,8pxyear.org.apache.juli.AsyncFileHandler`
+<pre>
+handlers = ..., <b>7pxkram.org.apache.juli.AsyncFileHandler,8pxyear.org.apache.juli.AsyncFileHandler</b>
+</pre>
+
 
 2. Konfigurace handlerů
 
@@ -122,8 +125,11 @@ cz.inovatika.sdnnt.services.PXKrameriusService.useParentHandlers=true
 ## Logování notifikací
 1. Handler & konfigurace
 
+<pre>
+handlers = ..., <b>9notifications.org.apache.juli.AsyncFileHandler</b>
+</pre>
+
 ```
-handlers = ..., 9notifications.org.apache.juli.AsyncFileHandler
 
 9notifications.org.apache.juli.AsyncFileHandler.directory = ${catalina.base}/logs
 9notifications.org.apache.juli.AsyncFileHandler.prefix = notifications.
