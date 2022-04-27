@@ -8,7 +8,7 @@
 
 Po instalaci serveru je potřeba si zkopírovat nastavení z následující adresy:
 
-https://github.com/NLCR/SeznamDNNT/tree/0.8/solr
+https://github.com/NLCR/SeznamDNNT/tree/main/solr
  
 do adresáře <solr_home>/server/solr 
 
