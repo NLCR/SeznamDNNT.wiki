@@ -59,7 +59,7 @@ U některých procesů a služeb je pohodlnější, když se logují do samostat
 1. Do řádku handlers přidat nový handler pro harvest procesy. Například: 
 
 <pre>
-handlers = 1catalina.org.apache.juli.AsyncFileHandler, 2localhost.., 4host-manager..., <b>5harvest.org.apache.juli.AsyncFileHandler</b>
+handlers = 1catalina.org.apache.juli.AsyncFileHandler, 2localhost.., 4host-manager...,<b>5harvest.org.apache.juli.AsyncFileHandler</b>
 </pre>
 
 2. Konfigurace handleru
@@ -89,7 +89,7 @@ cz.inovatika.sdnnt.index.utils.useParentHandlers=true
 
 1. Přidat handlery 
 <pre>
-handlers = ..., <b>7pxkram.org.apache.juli.AsyncFileHandler,8pxyear.org.apache.juli.AsyncFileHandler</b>
+handlers = ...,<b>7pxkram.org.apache.juli.AsyncFileHandler,8pxyear.org.apache.juli.AsyncFileHandler</b>
 </pre>
 
 
@@ -126,7 +126,7 @@ cz.inovatika.sdnnt.services.PXKrameriusService.useParentHandlers=true
 1. Handler & konfigurace
 
 <pre>
-handlers = ..., <b>9notifications.org.apache.juli.AsyncFileHandler</b>
+handlers = ...,<b>9notifications.org.apache.juli.AsyncFileHandler</b>
 </pre>
 
 ```
