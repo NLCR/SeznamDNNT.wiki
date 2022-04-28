@@ -86,6 +86,29 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
   // Externí konfigurace pro řízení pro cookies - Použitá komponenta https://github.com/orestbida/cookieconsent
   "cookieconsent-init_cs": "/<path_to_config>/cookie.js",
   "cookieconsent-init_en": "/<path_to_config>/cookie.js",
+  // Řízení harvestovacích procedur
+  "OAIHavest": {
+       // Adresa OAI  
+       "url": "http://aleph.nkp.cz/OAI",
+        // Pocet opakovani
+	"numrepeat": 15,
+	// Cekani mezi opakováními
+        "seconds" : 10
+   },
+   // Přihlašovací link na shibboleth nebo wayf
+   "shibiplink":"shib_login_callback?shib=default",
+   // Logout link  
+   "shiblogoutlink":"shiblogoutlink":"https://sp./Shibboleth.sso/Logout?return=https://sdnnt.nkp.cz",
+   // Konfigurace institucí
+   "institutions":[
+	{ 
+          // Akronym instituce
+	  "acronym":"MZK",
+          // Plne jmeno
+	  "name":"Moravska zemska knihovna"
+	}
+    ]
+
 
 }
 ```
