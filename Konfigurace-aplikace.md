@@ -5,7 +5,7 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
 1. Client
 2. Server
  
-```javascript
+```js
 {
   "client":{ ... }
   "server": { ... }
