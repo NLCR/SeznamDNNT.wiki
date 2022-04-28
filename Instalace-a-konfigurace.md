@@ -194,7 +194,12 @@ Další krok je import setu DNT, který je v katalogu již přítomen.  Ten se s
 _Poznámka: Importy dat se mohou spouštět pouze na localhostu. Vzdálený přístup není povolený _
 
 
+# Update dat. 
 
+Pro update SKC katalogu je definován proces update. Předpokládá se, že se bude pouštět v pravidelných intervalech systémovým časovačem - crontab.  
+Volání vypadá následovně: 
+
+`curl http://localhost:<tomcat_port>/sdnnt/api/index/update`
 # Smazání dat v solru catalog/zadosti/ atd.. 
 
 V solru jsou definované následující jádra: 
