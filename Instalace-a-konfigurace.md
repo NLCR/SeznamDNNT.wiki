@@ -218,6 +218,16 @@ Přičemž proměnná core musí být nahrazena odpovídajícím názvem jádra
 
 Do odpovídající adresářové struktury přehrajte obsah adresáře `solr` z distribučního zipu a v administračním rozhraní serveru SOLR najeďte na položku `Core Admin`, vyberte jádro a zvolte tlačítko `Reload` 
  
+# Záloha solr jader
+
+Po čisté instalaci se doporučuje vytvořit export solr indexů. Pokud máme k dispozici čistou instalaci, resp. tu na které nejsou žádné provozní 
+data pouze provedeny harvesty z OAI setů  **SKC** a **DNT** pak je postup následující. 
+
+1) Připravit adresářovou složku pro backup (Musí být na stejné úrovni jako složka catalog, například backup_catalog)
+2) Pomocí [https://solr.apache.org/guide/8_11/making-and-restoring-backups.html](BackupAPI) zavolat příkaz na backup http://localhost:8983/solr/<core>/replication?command=backup&location=<backup_folder> 
+ * Příkaz vytvoří podsložku s následujícím názvem `snapshot.<yyyyMMddHHmmssSSS>` a s kopií indexu 
+2) Restore je pomocí operace restore http://localhost:8983/solr/<core>/replication?command=restore&location=<backup_folder> 
+ 
 
 # Aktualizace dat
 
