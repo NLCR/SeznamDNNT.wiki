@@ -222,7 +222,14 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
 			}
 		  }
 
-          } 
+          },
+
+          // konfigurace dohledatelnosti záznamů, řídí se markovým polem 008, pokud je uvedeno rozmezí, rozhodující je horní mez
+          "search": {
+              "fromYear": 1910 // Spodní mez od které se mají  
+              "yearsBK": 12 // Počet roků od aktuálního roku - Knihy
+              "yearsSE": 12  // Počet roků od aktuálního roku - Periodika
+          }  
 
 }
 ```
