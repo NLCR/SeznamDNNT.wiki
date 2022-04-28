@@ -107,8 +107,122 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
           // Plne jmeno
 	  "name":"Moravska zemska knihovna"
 	}
-    ]
+    ],
+    // Konfigurace pro mailový server
+     "mail": {
+	  "from.user": "xxx@nkp.cz",
+	  "from.name": "SDNNT Admin user",
+	  "smtp.user": "smtp@user",
+	  "smtp.pass": "smtp@pass",
+	  "smtp.host" : "smtp.adddress",
+	  "smtp.auth": true,
+	  "smtp.starttls.enable": true,
+	  "smtp.port":587
+     },
+     // Konfigurace mailů pro registraci uživatelů 
+     "registration": {
+	  // Předmět
+          "subject": "Registrace uzivatele " ,
+	  // Zda se posílá čistý plain text či html 
+          "content.html": true
+      },
+      // Mail při resetu hesla, admin akce
+      "passwordreset": {
+	 "subject": "Reset hesla" ,
+	  "content.html": true
+       },
+       // Mail při resetu hesla - uživatelská akce
+       "resetlink": {
+	  "subject": "Zadost o resetovani hesla" ,
+	   "content.html": true
+        },
+        // Notifikace 
+        "notificationemail": {
+	   "subject": "Notifikace o zmene stavu" ,
+	   "content.html": true
+        },
 
+        // kontrola oproti kramériům
+        // Umožní redefinovat API endpointy v případě špatně nastavených linků v SKC       
+        "check_kramerius":{
+		"urls":{
+                     // Proces vždy srovnává prefix s tím co má uvedené v SKC, pokud se shodujem, nahradí patřičným endpoitem 
+		     "https://www.digitalniknihovna.cz/mzk/" :{
+			  "api":"https://kramerius.mzk.cz/search/"
+		      }
+		 }
+          },
+          // Konfigurace workflow 
+          "workflow" :{
+             // eskalace      
+	     "escalation" :{
+	           // Eskalace pro žádosti typu VNZ
+                   "VNZ" : {
+			"value": 1,
+			"unit": "day"
+		    },
+                    // Eskalace pro žádosti typu VNL
+	            "VNL" : {
+				"value": 1,
+				"unit": "day"
+		     },
+                     // Eskalace pro žádosti typu NZN  
+		     "NZN" : {
+			 "value": 1,
+			 "unit": "day"
+			 }
+		       },
+                       // Periody 
+		       "periods": {
+                                // Zda se má přepnout do debug modu a umožnit konfigurovat periody mezi přepnutím žádostí  
+				"debug": true | false
+			}
+		  }
+            },
+            // Nastavení jobů
+            "jobs": {
+                 // Nastavení pro spouštění workflow      
+		 "worklow": {
+			 "type": "workflow",
+                          // Qartz pattern - http://www.quartz-scheduler.org/documentation/quartz-2.3.0/tutorials/crontrigger.html#format
+			 "cron": "quartz_pattern"
+		  },
+			
+                  // Kontextová informace z krameria
+		  "krameriove_kontextova_informace": {
+                         "type":"kramerius_px_check",
+                          "cron": "quartz_pattern",
+                           // Blok iterace, umožňuje definovat přes co se bude iterovat při kontrole  
+                           "iteration": {
+                                 // Rozsah let 
+                                 "date_range": "[* TO 2020]",
+                            },
+                           // Blok pro výstup - umožňuje definovat výstupní akci  
+                           "results": {
+                                 "ctx": true
+                           }
+                    },
+                   // Notifikace pro den   
+	           "notifikace_den": {
+			"type": "notifications",
+			"interval": "den",
+			"cron": "quartz_pattern"
+		   },
+                   // Notifikace pro tyden   
+		   "notifikace_tyden": {
+			"type": "notifications",
+			 "interval": "tyden",
+			  "cron": "quartz_pattern"
+		   },
+                   // Notifikace mesic
+		   "notifikace_mesic": {
+			  "type": "notifications",
+			  "interval": "mesic",
+			  "cron": "quartz_pattern"
+			}
+		  }
+
+          } 
 
 }
 ```
