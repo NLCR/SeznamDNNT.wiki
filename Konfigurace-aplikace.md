@@ -77,3 +77,15 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
   }
 }
 ```
+## Serverová část
+
+```JavaScript
+{
+  // Adresa na solr
+  "solr.host": "solr.host.address",
+  // Externí konfigurace pro řízení pro cookies - Použitá komponenta https://github.com/orestbida/cookieconsent
+  "cookieconsent-init_cs": "/<path_to_config>/cookie.js",
+  "cookieconsent-init_en": "/<path_to_config>/cookie.js",
+
+}
+```
