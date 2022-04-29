@@ -1,4 +1,4 @@
-# Role v sýstemu
+# Role v systému
 
 * Běžný uživatel 
   - Může vyhledávat a navrhovat díla pouze uvedené na seznamu s výjimkou stavu **X** 
