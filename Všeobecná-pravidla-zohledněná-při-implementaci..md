@@ -34,11 +34,12 @@ Výše uvedená konfigurace říká, že má být umožněho hledat díla v rozm
 
 Uživatel má možnost vytvořit hromadný návrh a kurátor má možnost ho hromadně schválit nebo odmítnout.  
 Podmínky u hromandého návrhu: 
+
 1.  Uživatel do návrhu přidává pouze to co vídí. 
-   - Každá strana výsledků se musí přidávat zlvášť
+    - Každá strana výsledků se musí přidávat zlvášť
 
 2.  Kurátor může žádost schválit/odmítnout celou  
-   - Zde se již neodmítá a neschvaluje po stránkách
+    - Zde se již neodmítá a neschvaluje po stránkách
 
 
 
