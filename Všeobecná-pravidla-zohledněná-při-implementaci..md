@@ -28,8 +28,21 @@
 ``` 
 
 Výše uvedená konfigurace říká, že má být umožněho hledat díla v rozmezí let `1911 - (nynější rok-13)` u knih a `1911 - (nynější rok - 12)` u periodik. 
-Řizeno je to polem 008 a pokud je rozsah let, bere se vždy horní hodnota. 
+Řízeno je to polem 008 a pokud je rozsah let, bere se vždy horní hodnota. 
+
+# Hromadné návrhy a schvalování
+
+Uživatel má možnost vytvořit hromadný návrh a kurátor má možnost ho hromadně schválit nebo odmítnout.  
+Podmínky u hromandého návrhu: 
+1.  Uživatel do návrhu přidává pouze to co vídí. 
+   - Každá strana výsledků se musí přidávat zlvášť
+
+2.  Kurátor může žádost schválit/odmítnout celou  
+   - Zde se již neodmítá a neschvaluje po stránkách
 
 
+
+
+ 
   
 
