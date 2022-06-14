@@ -219,6 +219,36 @@ Z každého z nich je možno smazat data následujícím způsobem
 
 Přičemž proměnná core musí být nahrazena odpovídajícím názvem jádra
 
+
+# Párování  SDNNT a SKC záznamů
+
+Proces umožní napárovat DNT záznamy na SKC záznamy.  Název procesu je `dnt_skc_pair`. Ukázka konfigurace: 
+
+```
+ "nazev_jobu": {
+                   "type":"skc_type_check",
+                   "cron":"quartz_cron_pattern"
+  }
+
+```
+
+
+# Kontrola typů
+
+Proces umožní kontrolovat tituly a pokud se změní typ nebo místo vydání titul vyřadit nebo uložit jako žádost pro vyřazení.  Název procesu je `skc_type_check`. Ukázka konfigurace: 
+
+```
+ "nazev_jobu": {
+                   "type":"skc_type_check",
+                   "cron":"quartz_cron_pattern"
+  }
+
+```
+
+
+
+
+
 # Znovu načtení jádra/jader
 
 Do odpovídající adresářové struktury přehrajte obsah adresáře `solr` z distribučního zipu a v administračním rozhraní serveru SOLR najeďte na položku `Core Admin`, vyberte jádro a zvolte tlačítko `Reload` 
