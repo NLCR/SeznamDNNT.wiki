@@ -222,7 +222,7 @@ Přičemž proměnná core musí být nahrazena odpovídajícím názvem jádra
 
 # Párování  SDNNT a SKC záznamů
 
-Proces umožní napárovat DNT záznamy na SKC záznamy.  Název procesu je `dnt_skc_pair`. Ukázka konfigurace: 
+Proces umožní napárovat DNT záznamy na SKC záznamy.  Typ procesu je `dnt_skc_pair`. Ukázka konfigurace: 
 
 ```
  "nazev_jobu": {
@@ -235,7 +235,7 @@ Proces umožní napárovat DNT záznamy na SKC záznamy.  Název procesu je `dnt
 
 # Kontrola typů
 
-Proces umožní kontrolovat tituly a pokud se změní typ nebo místo vydání titul vyřadit nebo uložit jako žádost pro vyřazení.  Název procesu je `skc_type_check`. Ukázka konfigurace: 
+Proces umožní kontrolovat tituly a pokud se změní typ nebo místo vydání titul vyřadit nebo uložit jako žádost pro vyřazení.  Typ procesu je `skc_type_check`. Ukázka konfigurace: 
 
 ```
  "nazev_jobu": {
