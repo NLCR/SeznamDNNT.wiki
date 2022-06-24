@@ -273,19 +273,15 @@ data pouze provedeny harvesty z OAI setů  **SKC** a **DNT** pak je postup násl
 
   XML format zaznamu. Zaznam musi obsahovat minimalne: 
 
-`<ITEM>  
-
+```
+<ITEM>  
     <NAME>Tintin 8 - Žezlo krále Ottokara</NAME>  
-
     <EAN>9788000046518</EAN> 
-
     <TYPE>Kniha</TYPE>  
-
     <AUTHOR>Hergé</AUTHOR>  
-
     <PUBLISHING>ALBATROS</PUBLISHING>  
-
-  </ITEM>`
+  </ITEM>
+```
 
 # Aktualizace dat
 
