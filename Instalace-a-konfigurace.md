@@ -267,19 +267,25 @@ data pouze provedeny harvesty z OAI setů  **SKC** a **DNT** pak je postup násl
 
  - Aplikace umoznuje kontrolovat zaznamy pomoci importu katalogu distributoru. 
  Aktualne podporuje xml formaty:
-   distri.cz
-   kosmas
-   palmknihy.cz
+*   distri.cz
+*    kosmas
+*    palmknihy.cz
 
   XML format zaznamu. Zaznam musi obsahovat minimalne: 
 
 `
 <ITEM>  
+
     <NAME>Tintin 8 - Žezlo krále Ottokara</NAME>  
+
     <EAN>9788000046518</EAN> 
+
     <TYPE>Kniha</TYPE>  
+
     <AUTHOR>Hergé</AUTHOR>  
+
     <PUBLISHING>ALBATROS</PUBLISHING>  
+
   </ITEM>  
 `
 
