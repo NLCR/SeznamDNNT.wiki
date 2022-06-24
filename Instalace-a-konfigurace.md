@@ -280,7 +280,7 @@ data pouze provedeny harvesty z OAI setů  **SKC** a **DNT** pak je postup násl
     <TYPE>Kniha</TYPE>  
     <AUTHOR>Hergé</AUTHOR>  
     <PUBLISHING>ALBATROS</PUBLISHING>  
-  </ITEM>
+</ITEM>
 ```
 
 # Aktualizace dat
