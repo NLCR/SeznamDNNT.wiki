@@ -273,8 +273,7 @@ data pouze provedeny harvesty z OAI setů  **SKC** a **DNT** pak je postup násl
 
   XML format zaznamu. Zaznam musi obsahovat minimalne: 
 
-`
-<ITEM>  
+`<ITEM>  
 
     <NAME>Tintin 8 - Žezlo krále Ottokara</NAME>  
 
@@ -286,8 +285,7 @@ data pouze provedeny harvesty z OAI setů  **SKC** a **DNT** pak je postup násl
 
     <PUBLISHING>ALBATROS</PUBLISHING>  
 
-  </ITEM>  
-`
+  </ITEM>`
 
 # Aktualizace dat
 
