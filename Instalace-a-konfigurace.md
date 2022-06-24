@@ -262,7 +262,47 @@ data pouze provedeny harvesty z OAI setů  **SKC** a **DNT** pak je postup násl
 2) Pomocí [https://solr.apache.org/guide/8_11/making-and-restoring-backups.html](BackupAPI) zavolat příkaz na backup http://localhost:8983/solr/<core>/replication?command=backup&location=<backup_folder> 
  * Příkaz vytvoří podsložku s následujícím názvem `snapshot.<yyyyMMddHHmmssSSS>` a s kopií indexu 
 2) Restore je pomocí operace restore http://localhost:8983/solr/<core>/replication?command=restore&location=<backup_folder> 
- 
+
+# Kontrola proti distributorum
+
+ - Aplikace umoznuje kontrolovat zaznamy pomoci importu katalogu distributoru. 
+ Aktualne podporuje xml formaty:
+   distri.cz
+   kosmas
+   palmknihy.cz
+
+  XML format zaznamu: 
+
+<ITEM>
+    <NAME>Tintin 8 - Žezlo krále Ottokara</NAME>
+    <EAN>9788000046518</EAN>
+    <VAT>10%</VAT>
+    <PRICEVAT>169,00</PRICEVAT>
+    <AVAILABILITY>1</AVAILABILITY>
+    <AVAILABILITY_DETAIL>77</AVAILABILITY_DETAIL>
+    <AMOUNT_CENTRAL_AVAILABLE>0</AMOUNT_CENTRAL_AVAILABLE>
+    <DATEEXP>2017-08-31</DATEEXP>
+    <REPRINTING_DATE p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
+    <TYPE>Kniha</TYPE>
+    <SUBTITLE p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
+    <AUTHOR>Hergé</AUTHOR>
+    <ANNOTATION>Neohrožený reportér se s pejskem Filutou tentokrát vydává do Syldávie, aby tam doprovázel podivného profesora a znalce starých pečetí. Přitom narazí na spiknutí proti syldavskému králi a v krkolomné honičce pronásleduje lupiče starého žezla, bez něhož prý žádný syldavský král nemůže vládnout.</ANNOTATION>
+    <PUBLISHING>ALBATROS</PUBLISHING>
+    <IMAGE>https://cdn.albatrosmedia.cz/Images/Product/38272824/?width=300&amp;height=450&amp;ts=636575456798130000</IMAGE>
+    <IMAGE_LARGE>https://cdn.albatrosmedia.cz/Images/Product/38272824/?ts=636575456798130000</IMAGE_LARGE>
+    <PAGES>64</PAGES>
+    <BOOKBINDING>brožovaná lepená</BOOKBINDING>
+    <DIMENSION>220 x 290 mm</DIMENSION>
+    <RELEASE>0</RELEASE>
+    <EDITION p3:nil="true" xmlns:p3="http://www.w3.org/2001/XMLSchema-instance" />
+    <LANGUAGE>čeština</LANGUAGE>
+    <GENRE>komiks</GENRE>
+    <CATEGORY>Komiks</CATEGORY>
+    <AGE>8</AGE>
+    <SERIES>Tintinova dobrodružství</SERIES>
+    <TRANSLATOR>Kateřina Vinšová</TRANSLATOR>
+    <INTERPRETER />
+  </ITEM>  
 
 # Aktualizace dat
 
