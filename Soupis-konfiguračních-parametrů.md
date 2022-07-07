@@ -32,6 +32,9 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
      "numberOfItemsInRulenotification": 11000,
      // Maximální počet rule notifikací
      "numberOfRuleBasedNotifications": 10,
+     // application logo - url to application logo
+     "logo": "assets/img/logo-sdnnt-blue.png",
+
      // zobrazované identifikátory v tabulce indentifikátorů 
      "identifiers": ["015a", "020a", "022a"],
      // povolené třídění 
