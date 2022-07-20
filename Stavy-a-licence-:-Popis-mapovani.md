@@ -1,5 +1,5 @@
 
-| STAV |  LICENCE |POPIS STAVU | LHUTA |  automaticky proces| rucni proces | POZNAMKA |
+| STAV |  LICENCE |POPIS STAVU | LHUTA |  AUTOMATICKÝ PROCES| RUČNÍ PROCES | POZNÁMKA |
 |---|---|---|---|---|---|---|
 | NPA |  | Návrh na zařazení | 0 | čekání na termín 1.2. nebo 1.8., podle toho co je blíž | | 
 | PX |  | Pravděpodobně volná díla | | | | 
