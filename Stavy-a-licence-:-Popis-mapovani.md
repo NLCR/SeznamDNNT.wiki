@@ -1,4 +1,25 @@
+# Délha jednotlivých lhůt
 
+<!--
+Lhůty CSV
+Lhůta, Délka
+lhůta 0, termín 1.2 nebo 1.8 (podle toho co je blíž)
+lhůta 1, 6 měsíců
+lhůta 2, 28 dní
+lhůta 3, 5 pracovních dní
+lhůta 4, 18 měsíců
+lhůta 5, 5 pracovních dní
+ -->
+|Lhůta| Délka lhůty|
+|---|---|
+|lhůta 0| termín 1.2 nebo 1.8 (podle toho co je blíž)|
+|lhůta 1| 6 měsíců|
+|lhůta 2| 28 dní|
+|lhůta 3| 5 pracovních dní|
+|lhůta 4| 18 měsíců|
+|lhůta 5| 5 pracovních dní|
+
+# Stavy a licence
 | STAV |  LICENCE |POPIS STAVU | LHUTA |  AUTOMATICKÝ PROCES| RUČNÍ PROCES | POZNÁMKA |
 |---|---|---|---|---|---|---|
 | NPA |  | Návrh na zařazení | 0 | čekání na termín 1.2. nebo 1.8., podle toho co je blíž | | 
