@@ -28,6 +28,26 @@ DX, DNNTO/DNNTT, Pravděpodobně bude smazáno, "kurátor, admin"
 |NLX| DNNTT| Pracovní stav - označení díla po 18ti měsících| kurátor, admin|
 |DX| DNNTO/DNNTT| Pravděpodobně bude smazáno| kurátor, admin|
 
+# Seznam všech žádostí v SDNNT
+<!--
+Žádost, Popis žádosti, Typ žádosti, Pro stavy, Právo
+NZN, Návrh na zařazení, uživatelská žádost, "bez stavu, N", "nakladatel, knihovna, kurátor, hl. kurátor, admin"
+VN, Výzva k vyřazení, uživatelská žádost, "PA DNNTO/DNNTT, A DNNTO/DNNTT", "nakladatel, knihovna, kurátor, hl. kurátor, admin"
+VNL, "Výzva k vyřazení díla jiného nakladatele při získání licence na dílo. Mohou využít jiní nakladaelé, než kteří vydali původní dílo. Mohou získat licenci.", uživatelská žádost, "PA DNNTO, A DNNTO", "pouze jiný nakladatel, kurátor, hl. kurátor"
+VNZ, "Výzva k licenci pro terminál na místě samém", uživatelská žádost, "PA DNNTO, A DNNTO", "nakladatel (u svých děl), knihovna, kurátor, hl. kurátor, admin"
+PXN, "Návrhy na volné dílo", systémem generovaná žádost, "A DNNTO/DNNTT, PA DNNTO/DNNTT, NL DNNTT", automaticky
+DXN, "Návrhy na smazaná díla", systémem generovaná žádost, všechny stavy, automaticky
+-->
+
+|Žádost| Popis žádosti| Typ žádosti| Pro stavy| Právo|
+|---|---|---|---|---|
+|NZN| Návrh na zařazení| uživatelská žádost| bez stavu,  N| nakladatel, knihovna, kurátor, admin|
+|VN| Výzva k vyřazení| uživatelská žádost| PA DNNTO/DNNTT, A DNNTO/DNNTT| nakladatel, knihovna, kurátor, admin|
+|VNL| Výzva k vyřazení díla jiného nakladatele při získání licence na dílo. Mohou využít jiní nakladatelé, než kteří vydali původní dílo. Mohou získat licenci.| uživatelská žádost| PA DNNTO, A DNNTO| pouze jiný nakladatel, kurátor|
+|VNZ| Výzva k licenci pro terminál na místě samém| uživatelská žádost| PA DNNTO, A DNNTO| nakladatel (u svých děl), knihovna, kurátor, admin"|
+|PXN| Návrhy na volné dílo| systémem generovaná žádost| A DNNTO/DNNTT, PA DNNTO/DNNTT, NL DNNTT| automaticky|
+|DXN| Návrhy na smazaná díla| systémem generovaná žádost| všechny stavy| automaticky|
+
 # Délka jednotlivých lhůt
 
 <!--
