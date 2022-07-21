@@ -1,4 +1,4 @@
-# Délha jednotlivých lhůt
+# Délka jednotlivých lhůt
 
 <!--
 Lhůty CSV
