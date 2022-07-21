@@ -15,7 +15,7 @@ NLX, DNNTT, Pracovní stav - označení díla po 18ti měsících, "kurátor, ad
 DX, DNNTO/DNNTT, Pravděpodobně bude smazáno, "kurátor, admin"
 -->
 
-|Stav| licence| Popis stavu| Role|
+|Stav| Licence| Popis stavu| Role|
 |---|---|---|---|
 |A| DNNTO/DNNTT| Zařazeno| nakladatel, knihovna, kurátor, admin|
 |N| -| Vyřazeno (bylo na seznamu A)| nakladatel, knihovna, kurátor, admin|
