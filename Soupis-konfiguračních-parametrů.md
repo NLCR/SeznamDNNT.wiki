@@ -179,6 +179,75 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
 		       "periods": {
                                 // Zda se má přepnout do debug modu a umožnit konfigurovat periody mezi přepnutím žádostí  
 				"debug": true | false
+                                 // konfigurace nzn žádosti a lhůty pro vyřízení, konfigurují se pracovní dny 
+                                "period_nzn_0_5wd": {
+                                    // 5 pracovních dnů 
+                                    "value": 5
+                                 },
+                                 // konfigurace nzn žádosti a přenutí po 6 měsících
+                                 "period_nzn_2_6m" : {
+                                    // 6 kalendářních měsíců 
+                                    "value": 6
+                                 },
+                                 // datum 1.2 a 1.8 nelze konfigurovat
+                                 "period_nzn_1_12_18" : {
+                                 },
+                                 // konfigurace nzn žádosti a přenutí po 6 měsících
+                                 "period_nzn_2_6m" : {
+                                    // 6 kalendářních měsíců 
+                                    "value": 6
+                                 },
+                                 // Konfigurace pro žádost typu VN, 28 kalendářních dnů
+                                 "period_vn_0_28d": {
+                                    // 28 kalendářních dnů
+                                    "value":28
+                                 },
+                                 // Konfigurace pro žádost typu VNL, 5 pracovních dnů
+                                 "period_vln_0_5wd": {
+                                    // 5 pracovních dnů
+                                    "value":5
+                                  },
+
+                                 // Konfigurace pro žádost typu VNL, 10 kalendářních dnů
+                                 "period_vnl_1_10d": {
+                                    // 10 kalendářních dnů
+                                    "value":10
+                                  },
+
+                                 // Konfigurace pro žádost typu VNL, 18 měsíců
+                                 "period_vln_2_18m": {
+                                    // 18 měsíců
+                                    "value":18
+                                  },
+                                  // Konfigurace pro žádost typu VNL, 5 pracovních dnů
+                                  "period_vln_3_5wd": {
+                                    "value":5
+                                  },
+
+                                  // Konfigurace pro žádosti typu PXN 
+                                  "period_px_0_5wd" : {
+                                    // 5 pracovních dnů
+                                    "value":5
+                                   } 
+                                  // Konfigurace pro žádosti typu DXN 
+                                  "period_dx_0_5wd" : {
+                                    // 5 pracovních dnů
+                                    "value":5
+                                   },
+                                   // konfigurace svátků pro správný výpočet pracovních dnů  (každý den mimo sobotu, neděli a svétek definovaný v konfiguraci) 
+                                   "holidays":[
+                                       {
+                                           "day": 1
+                                           "month":1  
+                                       }, 
+                                       {
+                                           "day": 1
+                                           "month":5  
+                                       } 
+                                      .......
+                                    ]
+ 
+  
 			}
 		  }
             },
