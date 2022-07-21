@@ -1,3 +1,33 @@
+# Seznam všech stavů v aplikaci SDNNT
+
+<!--
+Stavy CSV
+Stav, Licence, Popis stavu, Role
+A, DNNTO/DNNTT, Zařazeno, "kurátor, admin, knihovna, nakladatel"
+N, -, Vyřazeno (bylo na seznamu A), "kurátor, admin, knihovna, nakladatel"
+PA, DNNTO/DNNTT, Návrh na zařazení, "kurátor, admin, knihovna, nakladatel"
+NL, DNNTT, "Omezení na terminál - plánované vydání po získání licence - na 18 měsíců. Jiní nakladatelé, kteří mají novou licenční smlouvu nebo budou vydávat tematicky podobné dílo", "kurátor, admin, knihovna, nakladatel"
+X, -, Volná díla, "kurátor, admin, knihovna"
+D, -, Smazáno, "kurátor, admin"
+NPA, -, Návrh na zařazení, "kurátor, admin"
+PX, DNNTO/DNNTT, Pravděpodobně volná díla, "kurátor, admin"
+NLX, DNNTT, Pracovní stav - označení díla po 18ti měsících, "kurátor, admin"
+DX, DNNTO/DNNTT, Pravděpodobně bude smazáno, "kurátor, admin"
+-->
+
+|Stav| licence| Popis stavu| Role|
+|---|---|---|---|
+|A| DNNTO/DNNTT| Zařazeno| nakladatel, knihovna, kurátor, admin|
+|N| -| Vyřazeno (bylo na seznamu A)| nakladatel, knihovna, kurátor, admin|
+|PA| DNNTO/DNNTT| Návrh na zařazení| nakladatel, knihovna, kurátor, admin|
+|NL| DNNTT| Omezení na terminál - plánované vydání po získání licence - na 18 měsíců. Jiní nakladatelé, kteří mají novou licenční smlouvu nebo budou vydávat tematicky podobné dílo| nakladatel, knihovna, kurátor, admin|
+|X| -| Volná díla| knihovna, kurátor, admin|
+|D| -| Smazáno| kurátor, admin|
+|NPA| -| Návrh na zařazení| kurátor, admin|
+|PX| DNNTO/DNNTT| Pravděpodobně volná díla| kurátor, admin|
+|NLX| DNNTT| Pracovní stav - označení díla po 18ti měsících| kurátor, admin|
+|DX| DNNTO/DNNTT| Pravděpodobně bude smazáno| kurátor, admin|
+
 # Délka jednotlivých lhůt
 
 <!--
