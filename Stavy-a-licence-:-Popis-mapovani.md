@@ -48,7 +48,7 @@ DXN, "Návrhy na smazaná díla", systémem generovaná žádost, všechny stavy
 |PXN| Návrhy na volná díla| systémem generovaná žádost| A DNNTO/DNNTT, PA DNNTO/DNNTT, NL DNNTT| automaticky|
 |DXN| Návrhy na smazaná díla| systémem generovaná žádost| všechny stavy| automaticky|
 
-# Délka jednotlivých lhůt
+# Délky jednotlivých lhůt
 
 <!--
 Lhůty CSV
