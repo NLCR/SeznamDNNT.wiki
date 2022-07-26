@@ -1,3 +1,10 @@
+# Seznam všech licencí v aplikaci SDNNT
+
+|Licence| Popis licence| Role|
+|---|---|---|
+|DNNTO| Licence pro online přístup| nakladatel, knihovna, kurátor, hl. kurátor, admin|
+|DNNTT| Licence pro terminálový přístup| nakladatel, knihovna, kurátor, hl. kurátor, admin|
+
 # Seznam všech stavů v aplikaci SDNNT
 
 <!--
