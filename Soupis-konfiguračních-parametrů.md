@@ -96,7 +96,9 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
         // Pocet opakovani
 	"numrepeat": 15,
 	// Cekani mezi opakováními
-        "seconds" : 10
+        "seconds" : 10,
+        
+
    },
    // Přihlašovací link na shibboleth nebo wayf
    "shibiplink":"shib_login_callback?shib=default",
@@ -295,8 +297,13 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
 		  }
 
           },
+          
+          // Při dotahování granularity a rozhodování o licencích ročníků periodik se bere v potaz frekvence vydávání
+          // řízeno polem marc_008 pozice 18 a 19. 
+          "granularity.se.00818":"r",
+          "granularity.se.00819":"b,c,d,e,f,j,q,t,s,m,w,z",
 
-          // konfigurace dohledatelnosti záznamů, řídí se markovým polem 008, pokud je uvedeno rozmezí, rozhodující je horní mez
+          // konfigurace dohledatelnosti záznamů, řídí se markovým polem 008. Pokud je uvedeno rozmezí, rozhodující je horní mez
           "search": {
               "fromYear": 1910 // Spodní mez od které se mají  
               "yearsBK": 12 // Počet roků od aktuálního roku - Knihy
