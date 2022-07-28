@@ -191,8 +191,15 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                                     // 6 kalendářních měsíců 
                                     "value": 6
                                  },
-                                 // datum 1.2 a 1.8 nelze konfigurovat
+                                 // definuje hranici pro překlopení děl NZN 
                                  "period_nzn_1_12_18" : {
+					// Definuje seznam měsíců které spadnou do zimního období. 
+                                        // Prní den následujícího měsíce dojde k překlopení t.j.  - 1.3 
+                                        "winter": "9,10,11,12,1,2",
+                                        // Definuje seznam měsíců pro které platí letní odbdobí 
+                                        // První den následujícího měsíce dojde k překlopení t.j - 1.9.
+					"summer":"3,4,5,6,7,8"
+
                                  },
                                  // konfigurace nzn žádosti a přenutí po 6 měsících
                                  "period_nzn_2_6m" : {
