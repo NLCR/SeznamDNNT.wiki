@@ -92,4 +92,23 @@ lhůta 5, 5 pracovních dní
 | VNZ |  | Výzva k licenci pro terminál na místě samém | 3 | | 5 pracovních dní | 
 | NZN |  |  Návrh na zařazení | 5 | | 5 pracovních dní | 
 
+# Seznam stavů vázaných k aktualizaci dat ze Souborného katalogu ČR
+<!--
+Update CSV
+Stav,Následnický záznam,Zkratka v SDNNT,Žádost,Význam
+Dx,nalezen,SKC_1,DXN,Smazaný záznam - nalezený následník bez licence a bez stavu
+Dx,nalezen,SKC_2a,DXN,Smazaný záznam - nalezený následník se stejnou licencí
+Dx,nalezen,SKC_2b,DXN,Smazaný záznam - nalezený následník s rozdílnou licencí
+Dx,nalezen,SKC_3,DXN,Smazaný záznam - Více následníků
+Dx,nenalezen,SKC_4a,DXN,Následnícký záznam se nenašel
+Dx,nenalezen,SKC_4b,DXN,Následnícký záznam se nenašel (vznikne později)
+-->
 
+|Stav|Následnický záznam|Zkratka v SDNNT|Žádost|Význam|
+|---|---|---|---|---|
+|Dx|nalezen|SKC_1|DXN|Smazaný záznam - nalezený následník bez licence a bez stavu|
+|Dx|nalezen|SKC_2a|DXN|Smazaný záznam - nalezený následník se stejnou licencí|
+|Dx|nalezen|SKC_2b|DXN|Smazaný záznam - nalezený následník s rozdílnou licencí|
+|Dx|nalezen|SKC_3|DXN|Smazaný záznam - Více následníků|
+|Dx|nenalezen|SKC_4a|DXN|Následnícký záznam se nenašel|
+|Dx|nenalezen|SKC_4b|DXN|Následnícký záznam se nenašel (vznikne později)|
