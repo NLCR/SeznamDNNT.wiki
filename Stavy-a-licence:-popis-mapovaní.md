@@ -110,5 +110,5 @@ Dx,nenalezen,SKC_4b,DXN,Následnícký záznam se nenašel (vznikne později)
 |Dx|nalezen|SKC_2a|DXN|Smazaný záznam - nalezený následník se stejnou licencí|
 |Dx|nalezen|SKC_2b|DXN|Smazaný záznam - nalezený následník s rozdílnou licencí|
 |Dx|nalezen|SKC_3|DXN|Smazaný záznam - Více následníků|
-|Dx|nenalezen|SKC_4a|DXN|Změna místa vydání a změna typu dokumentu|
+|Dx|nenalezen|SKC_4a|DXN|Změna místa vydání nebo typu dokumentu|
 |Dx|nenalezen|SKC_4b|DXN|Následnícký záznam se nenašel (vznikne později)|
