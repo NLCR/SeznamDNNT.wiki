@@ -50,21 +50,19 @@ cz.inovatika.sdnnt.services.impl.level=INFO
 
 Harvest
 ```properties
+# Harvest
 cz.inovatika.sdnnt.index.utils.handlers=5harvest.org.apache.juli.AsyncFileHandler
 cz.inovatika.sdnnt.index.utils.useParentHandlers=true
-```
 
-Harvest SKC 
-```properties
+# Harvest SKC
 cz.inovatika.sdnnt.index.OAIHarvester.handlers=5harvest.org.apache.juli.AsyncFileHandler
 cz.inovatika.sdnnt.index.OAIHarvester.useParentHandlers=true
-```
 
-Harvest DNT
-```properties
+# Harvest DNT
 cz.inovatika.sdnnt.index.DntAlephImporter.handlers=5harvest.org.apache.juli.AsyncFileHandler
 cz.inovatika.sdnnt.index.DntAlephImporter.useParentHandlers=true
 ```
+
 
 Notifikace
 ```properties
