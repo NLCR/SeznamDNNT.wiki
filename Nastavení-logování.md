@@ -42,3 +42,21 @@ krameriove_kontext_px_check.useParentHandlers=true
 
 ## SDNNT
 Pro přiřazení loggeru proceduře je nutné přidat konfiguraci do souboru: `$TOMCAT_HOME/.sdnnt/config.json`
+```javascript
+"<název_procedury>": {
+    "logger": "<název_loggeru>"
+}
+```
+
+Příklad:
+```json
+"kram_kontextova_informace": {
+	"type":"kramerius_px_check",
+	"logger": "krameriove_kontext_px_check",
+	"cron": "* * * * * ? *",
+	"iteration": {},
+	"results":{
+		"ctx": true
+	}
+}
+```
