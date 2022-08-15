@@ -1,0 +1,1 @@
+# Aktualizace granurality
