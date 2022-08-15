@@ -9,7 +9,7 @@ handlers = ...,<číslo><název_handleru>.org.apache.juli.AsyncFileHandler
 
 Konfigurace handleru
 ``` 
-<číslo><název_handleru>.org.apache.juli.AsyncFileHandler.directory = <místo_uložení_souboru>
+<číslo><název_handleru>.org.apache.juli.AsyncFileHandler.directory = <místo_uložení_logu>
 <číslo><název_handleru>.org.apache.juli.AsyncFileHandler.prefix = <název_souboru>.
 <číslo><název_handleru>.org.apache.juli.AsyncFileHandler.maxDays = 10
 <číslo><název_handleru>.org.apache.juli.AsyncFileHandler.encoding = UTF-8
