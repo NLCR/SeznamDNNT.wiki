@@ -19,7 +19,7 @@ Přiřazení loggeru proceduře
 ```
 <název_loggeru>.level=<SEVERE | WARNING | INFO | CONFIG | FINE | FINER | FINEST>
 <název_loggeru>.handlers=<handler>
-<název_loggeru>.useParentHandlers=true
+<název_loggeru>.useParentHandlers=<true | false>
 ```
 
 Příklad: 
