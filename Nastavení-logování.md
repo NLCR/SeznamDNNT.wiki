@@ -15,7 +15,7 @@ Konfigurace logovacího souboru
 
 Přiřazení loggeru proceduře
 ```
-<název_loggeru>.level= <SEVERE | WARNING | INFO | CONFIG | FINE | FINER | FINEST>
+<název_loggeru>.level=<SEVERE | WARNING | INFO | CONFIG | FINE | FINER | FINEST>
 <název_loggeru>.handlers=<číslo><název_handleru>.org.apache.juli.AsyncFileHandler
 <název_loggeru>.useParentHandlers=true
 ```
