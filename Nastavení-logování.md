@@ -7,7 +7,7 @@ Přidání handlaru
 handlers = ...,<číslo><název_handleru>.org.apache.juli.AsyncFileHandler
 ```
 
-Konfigurace logovacího souboru 
+Konfigurace handleru
 ``` 
 <číslo><název_handleru>.org.apache.juli.AsyncFileHandler.directory = <místo_uložení_souboru>
 <číslo><název_handleru>.org.apache.juli.AsyncFileHandler.prefix = <název_souboru>.
@@ -27,7 +27,7 @@ Příklad:
 # Přidání handlaru
 handlers = ...,7pxkram.org.apache.juli.AsyncFileHandler
 
-# Nastavení handlaru
+# Nastavení handlaru a logovacího souboru
 7pxkram.org.apache.juli.AsyncFileHandler.level = FINE
 7pxkram.org.apache.juli.AsyncFileHandler.directory = ${catalina.base}/logs
 7pxkram.org.apache.juli.AsyncFileHandler.prefix = kontextcheck.
