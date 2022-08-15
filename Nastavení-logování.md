@@ -3,7 +3,9 @@ Logování se nastavuje v souboru: `$TOMCAT_HOME/conf/logging.properties`
 
 ### Popis konfigurace
 Přidání handlaru
-`handlers = ...,<číslo><název_handleru>.org.apache.juli.AsyncFileHandler`
+```
+handlers = ...,<číslo><název_handleru>.org.apache.juli.AsyncFileHandler
+```
 
 Konfigurace logovacího souboru 
 ``` 
