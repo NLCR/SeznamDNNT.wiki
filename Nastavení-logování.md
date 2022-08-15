@@ -39,4 +39,4 @@ krameriove_kontext_px_check.useParentHandlers=true
 ```
 
 ## SDNNT
-Pro přiřazení loggeru proceduře je nutné přidat konfiguraci do souboru: `$TOMCAT_HOME/.sdnnt/config.json
+Pro přiřazení loggeru proceduře je nutné přidat konfiguraci do souboru: `$TOMCAT_HOME/.sdnnt/config.json`
