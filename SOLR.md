@@ -1,1 +1,24 @@
--
+Seznam všech jader v SOLR
+* autority:
+* catalog:
+* history:
+* imports:
+* imports_documents:
+* notifications:
+* sdnnt: verze SDNNT 1.0.6 už jádro nepoužívá
+* users:
+* shibusers:
+* zadost:
+
+
+Nastavení zálohování
+
+- v $SOLR_HOME/solr.xml je nutné nastavit umístění (bez tohoto nastavení se musí použít složka data v jádru, jiná cesta není funkční např. $SOLR_HOME/catalog/data/my_backup)
+
+```xml
+<backup>
+	<repository name="folder_name" class="org.apache.solr.core.backup.repository.LocalFileSystemRepository">
+		<str name="location">path_to_repo_folder</str>
+	</repository>
+</backup>
+```
