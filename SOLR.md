@@ -23,3 +23,7 @@ Seznam všech jader v SOLR
 </backup>
 ```
 2. zálohu spustíme příkazem: `curl http://localhost:<SOLR_PORT_výchozí_8983>/solr/<core_name>/replication?command=backup`
+- Pro podrobnější informace viz [SOLR 8.11 dokumentace](https://solr.apache.org/guide/8_11/making-and-restoring-backups.html)
+
+## Obnova zálohy 
+
