@@ -2,7 +2,7 @@ Seznam všech jader v SOLR
 * [autority](https://github.com/NLCR/SeznamDNNT/blob/main/solr/autority/conf/managed-schema):
 * [catalog](https://github.com/NLCR/SeznamDNNT/blob/main/solr/catalog/conf/managed-schema):
 * [history](https://github.com/NLCR/SeznamDNNT/blob/main/solr/history/conf/managed-schema):
-* [imports](https://github.com/NLCR/SeznamDNNT/blob/main/solr/imports/conf/managed-schema]:
+* [imports](https://github.com/NLCR/SeznamDNNT/blob/main/solr/imports/conf/managed-schema):
 * [imports_documents](https://github.com/NLCR/SeznamDNNT/blob/main/solr/imports_documents/conf/managed-schema):
 * [notifications](https://github.com/NLCR/SeznamDNNT/blob/main/solr/notifications/conf/managed-schema):
 * sdnnt: verze SDNNT 1.0.6 už jádro nepoužívá
