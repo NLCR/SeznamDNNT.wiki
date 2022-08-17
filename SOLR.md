@@ -1,14 +1,14 @@
 Seznam všech jader v SOLR
-* autority:
-* catalog:
-* history:
-* imports:
-* imports_documents:
-* notifications:
+* [autority](https://github.com/NLCR/SeznamDNNT/blob/main/solr/autority/conf/managed-schema):
+* [catalog](https://github.com/NLCR/SeznamDNNT/blob/main/solr/catalog/conf/managed-schema):
+* [history](https://github.com/NLCR/SeznamDNNT/blob/main/solr/history/conf/managed-schema):
+* [imports](https://github.com/NLCR/SeznamDNNT/blob/main/solr/imports/conf/managed-schema]:
+* [imports_documents](https://github.com/NLCR/SeznamDNNT/blob/main/solr/imports_documents/conf/managed-schema):
+* [notifications](https://github.com/NLCR/SeznamDNNT/blob/main/solr/notifications/conf/managed-schema):
 * sdnnt: verze SDNNT 1.0.6 už jádro nepoužívá
-* users:
-* shibusers:
-* zadost:
+* [users](https://github.com/NLCR/SeznamDNNT/blob/main/solr/users/conf/managed-schema):
+* [shibusers](https://github.com/NLCR/SeznamDNNT/blob/main/solr/shibusers/conf/managed-schema):
+* [zadost](https://github.com/NLCR/SeznamDNNT/blob/main/solr/zadost/conf/managed-schema):
 
 
 ## Nastavení zálohování
