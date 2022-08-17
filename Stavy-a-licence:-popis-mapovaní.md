@@ -60,7 +60,7 @@ DXN, "Návrhy na smazaná díla", systémem generovaná žádost, všechny stavy
 <!--
 Lhůty CSV
 Lhůta, Délka
-lhůta 0, termín 1.2 nebo 1.8 (podle toho co je blíž)
+lhůta 0, termín 1.3 nebo 1.9 (podle toho co je blíž)
 lhůta 1, 6 měsíců
 lhůta 2, 28 dní
 lhůta 3, 5 pracovních dní
@@ -69,7 +69,7 @@ lhůta 5, 5 pracovních dní
  -->
 |Lhůta| Délka lhůty|
 |---|---|
-|lhůta 0| termín 1.2 nebo 1.8 (podle toho co je blíž)|
+|lhůta 0| termín 1.3 nebo 1.9 (podle toho co je blíž)|
 |lhůta 1| 6 měsíců|
 |lhůta 2| 28 dní|
 |lhůta 3| 5 pracovních dní|
