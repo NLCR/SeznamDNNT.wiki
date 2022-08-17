@@ -13,7 +13,7 @@ Seznam všech jader v SOLR
 
 ## Nastavení zálohování
 
-- v $SOLR_HOME/solr.xml je nutné nastavit umístění (bez tohoto nastavení se musí použít složka data v jádru, jiná cesta není funkční např. $SOLR_HOME/catalog/data/my_backup)
+1. v $SOLR_HOME/solr.xml je nutné nastavit umístění (bez tohoto nastavení se musí použít složka data v jádru např. $SOLR_HOME/catalog/data/my_backup, jiná cesta není funkční)
 
 ```xml
 <backup>
@@ -22,4 +22,4 @@ Seznam všech jader v SOLR
 	</repository>
 </backup>
 ```
-
+2. zálohu spustíme příkazem: `curl http://localhost:<SOLR_PORT_výchozí_8983>/solr/<core_name>/replication?command=backup`
