@@ -11,7 +11,7 @@ Seznam všech jader v SOLR
 * zadost:
 
 
-Nastavení zálohování
+## Nastavení zálohování
 
 - v $SOLR_HOME/solr.xml je nutné nastavit umístění (bez tohoto nastavení se musí použít složka data v jádru, jiná cesta není funkční např. $SOLR_HOME/catalog/data/my_backup)
 
@@ -22,3 +22,4 @@ Nastavení zálohování
 	</repository>
 </backup>
 ```
+
