@@ -1,4 +1,4 @@
-Seznam všech jader v SOLR
+## Seznam všech jader v SOLR
 * [autority](https://github.com/NLCR/SeznamDNNT/blob/main/solr/autority/conf/managed-schema):
 * [catalog](https://github.com/NLCR/SeznamDNNT/blob/main/solr/catalog/conf/managed-schema):
 * [history](https://github.com/NLCR/SeznamDNNT/blob/main/solr/history/conf/managed-schema):
