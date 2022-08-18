@@ -201,11 +201,6 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
 					"summer":"3,4,5,6,7,8"
 
                                  },
-                                 // konfigurace nzn žádosti a přenutí po 6 měsících
-                                 "period_nzn_2_6m" : {
-                                    // 6 kalendářních měsíců 
-                                    "value": 6
-                                 },
                                  // Konfigurace pro žádost typu VN, 28 kalendářních dnů
                                  "period_vn_0_28d": {
                                     // 28 kalendářních dnů
