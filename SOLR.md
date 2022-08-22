@@ -12,7 +12,7 @@
 
 ## Nastavení zálohování
 
-1. v $SOLR_HOME/solr.xml je nutné nastavit umístění (bez tohoto nastavení se musí použít složka data v jádru např. $SOLR_HOME/catalog/data/my_backup, jiná cesta není funkční)
+1. v `$SOLR_HOME/solr.xml` je nutné nastavit umístění (bez tohoto nastavení se musí použít složka data v jádru např. `$SOLR_HOME/catalog/data/my_backup`, jiná cesta není funkční)
 
 ```xml
 <backup>
