@@ -259,13 +259,45 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
             "jobs": {
                  // Nastavení pro spouštění workflow      
 		 "worklow": {
+                         "logger":"logger_name",  // Jméno loggeru 
 			 "type": "workflow",
                           // Qartz pattern - http://www.quartz-scheduler.org/documentation/quartz-2.3.0/tutorials/crontrigger.html#format
 			 "cron": "quartz_pattern"
 		  },
-			
+
+
+                  // kontrola typu a mista vydani
+                  "parovaní_kontrola_typu": {
+                                "type": "skc_type_check",
+                                "cron": "quartz_pattern",
+                                "logger": "update_kontrola",
+                                "results":{
+                                        "SKC_1": "request" | "state",
+                                        "SKC_2": "request" | "state",
+                                        "SKC_3": "request" | "state",
+                                        "SKC_4a": "request" | "state",
+                                        "SKC_4b": "request | "state""
+                                }
+                   },
+
+
+		  // Prochazeni pripadu SKC_4 a nachazeni nasledniku
+	          SKC_4:{
+                         "logger":"logger_name",  // Jméno loggeru 
+                         "type": "skc_4",
+                         "cron": "quartz_pattern",
+                         "results":{
+                                        "SKC_1": "request" | "state",
+                                        "SKC_2": "request" | "state",
+                                        "SKC_3": "request" | "state",
+                                        "SKC_4a": "request" | "state",
+                                        "SKC_4b": "request | "state""
+                         }
+                  },
+
                   // Kontextová informace z krameria
 		  "krameriove_kontextova_informace": {
+                         "logger":"logger_name",  // Jméno loggeru 
                          "type":"kramerius_px_check",
                           "cron": "quartz_pattern",
                            // Blok iterace, umožňuje definovat přes co se bude iterovat při kontrole  
@@ -280,18 +312,21 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                     },
                    // Notifikace pro den   
 	           "notifikace_den": {
+                         "logger":"logger_name",  // Jméno loggeru 
 			"type": "notifications",
 			"interval": "den",
 			"cron": "quartz_pattern"
 		   },
                    // Notifikace pro tyden   
 		   "notifikace_tyden": {
+                         "logger":"logger_name",  // Jméno loggeru 
 			"type": "notifications",
 			 "interval": "tyden",
 			  "cron": "quartz_pattern"
 		   },
                    // Notifikace mesic
 		   "notifikace_mesic": {
+                         "logger":"logger_name",  // Jméno loggeru 
 			  "type": "notifications",
 			  "interval": "mesic",
 			  "cron": "quartz_pattern"
