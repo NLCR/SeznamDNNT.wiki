@@ -98,14 +98,12 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
 	// Cekani mezi opakováními
         "seconds" : 10,
          "results":{
-                                        "SKC_1": "request" | "state",  // konfigurace toho jak maji koncit pripady následníků "request" = žádost, "state" - rovnou změna stavu
-                                        "SKC_2": "request" | "state",
-                                        "SKC_3": "request" | "state",
-                                        "SKC_4a": "request" | "state",
-                                        "SKC_4b": "request" | "state"
+           "SKC_1": "request" | "state",  // konfigurace toho jak maji koncit pripady následníků "request" = žádost, "state" - rovnou změna stavu
+           "SKC_2": "request" | "state",
+           "SKC_3": "request" | "state",
+           "SKC_4a": "request" | "state",
+           "SKC_4b": "request" | "state"
                         }
-
-
    },
    // Přihlašovací link na shibboleth nebo wayf
    "shibiplink":"shib_login_callback?shib=default",
