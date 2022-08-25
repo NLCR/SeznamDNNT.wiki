@@ -153,7 +153,8 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
         },
 
         // kontrola oproti kramériům
-        // Umožní redefinovat API endpointy v případě špatně nastavených linků v SKC       
+        // Umožní redefinovat API endpointy v případě špatně nastavených linků v SKC  
+        // Konfigurace se využívá v procesech kontroly zda je dílo veřejné kramerius_px_check  a refresh_granularities
         "check_kramerius":{
 		"urls":{
                      // Proces vždy srovnává prefix s tím co má uvedené v SKC, pokud se shodujem, nahradí patřičným endpoitem 
@@ -262,6 +263,9 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
             },
             // Nastavení jobů
             "jobs": {
+                 // Načtení granularity z kramériů
+
+                  
                  // Nastavení pro spouštění workflow      
 		 "worklow": {
                          "logger":"logger_name",  // Jméno loggeru 
@@ -285,6 +289,18 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                                 }
                    },
 
+                  // Doplneni granularity   
+		 "kontrola_granularity": {
+			type": "refresh_granularities",
+			"logger":"refresh_granularities",
+			"cron": "quartz_pattern"
+		 },
+                  // Nastavenení stavů, dplňuje pouze ty části granularity u kterých není vyplněný stav 
+		 "kontrola_granularity": {
+			type": "setstates_granularities",
+			"logger":"setstates_granularities",
+			"cron": "quartz_pattern"
+		 },
 
 		  // Prochazeni pripadu SKC_4 a nachazeni nasledniku
 	          SKC_4:{
@@ -307,12 +323,16 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                           "cron": "quartz_pattern",
                            // Blok iterace, umožňuje definovat přes co se bude iterovat při kontrole  
                            "iteration": {
-                                 // Rozsah let 
+                                 // Rozsah let pres ktery se ma iterovat
                                  "date_range": "[* TO 2020]",
+                                 // stavy pres ktere se ma iterovat
+                                 "states":["A","PA"],
+ 
                             },
                            // Blok pro výstup - umožňuje definovat výstupní akci  
                            "results": {
-                                 "ctx": true
+                                 "ctx": true,  // doplni kontextovou informaci
+                                 "state":"A"   // zmeni stav
                            }
                     },
                    // Notifikace pro den   
