@@ -96,3 +96,18 @@ Dx,nenalezen,SKC_4b,DXN,Následnícký záznam se nenašel (vznikne později)
 |Dx|nalezen|SKC_3|DXN|Smazaný záznam - Více následníků|
 |Dx|nenalezen|SKC_4a|DXN|Změna místa vydání nebo typu dokumentu|
 |Dx|nenalezen|SKC_4b|DXN|Následnícký záznam se nenašel (vznikne později)|
+
+# Workflow 
+
+## Návrhy na zařazení na seznam (NZN)
+![SDNNT_stavy-Sběr návrhů drawio](https://user-images.githubusercontent.com/78028909/186858814-fac5fa2c-7e53-4ce8-a071-74b595c02dba.svg)
+
+## Opětovné zařazení na seznam
+![SDNNT_stavy-Opětovné zařazení drawio](https://user-images.githubusercontent.com/78028909/186859352-d49441c0-0d58-4e56-ba65-0da639c0cfeb.svg)
+
+## Výzvy k vyřazení ze seznamu (VN, VNL, VNZ)
+![SDNNT_stavy-Vyřazení ze seznamu drawio](https://user-images.githubusercontent.com/78028909/186859015-7f3bf1dc-4a3c-4cfa-b593-6545c2c4d65a.svg)
+
+## Volná díla
+![SDNNT_stavy-Volná díla drawio](https://user-images.githubusercontent.com/78028909/186859186-47dad4ac-52be-47ad-b5c9-d4f14ea9ce55.svg)
+ 
