@@ -89,6 +89,14 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
   // Externí konfigurace pro řízení pro cookies - Použitá komponenta https://github.com/orestbida/cookieconsent
   "cookieconsent-init_cs": "/<path_to_config>/cookie.js",
   "cookieconsent-init_en": "/<path_to_config>/cookie.js",
+
+	"server": {
+	  // Maximální položek v žádosti přes API
+          "api":{
+	      "maximumItemInRequest":2000		
+         },
+
+
   // Řízení harvestovacích procedur
   "OAIHavest": {
        // Adresa OAI  
