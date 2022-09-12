@@ -1,0 +1,1 @@
+- Popis kompilace aplikace SNNT
