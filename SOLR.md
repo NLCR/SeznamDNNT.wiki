@@ -8,7 +8,7 @@
 * [users](https://github.com/NLCR/SeznamDNNT/blob/main/solr/users/conf/managed-schema):
 * [shibusers](https://github.com/NLCR/SeznamDNNT/blob/main/solr/shibusers/conf/managed-schema):
 * [zadost](https://github.com/NLCR/SeznamDNNT/blob/main/solr/zadost/conf/managed-schema):
-* sdnnt: verze SDNNT 1.0.6 už jádro nepoužívá
+* sdnnt: verze SDNNT 1.0.6 a výšší už jádro nepoužívá
 
 ## Nastavení zálohování
 
