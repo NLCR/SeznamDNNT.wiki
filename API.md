@@ -1,5 +1,3 @@
-
- 
 Při vytváření žádostí se validuje následující: 
 - identifikátor není v žádném jiném návrhu od stejného uživatele
 - identifikátor existuje 
