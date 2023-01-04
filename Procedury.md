@@ -2,7 +2,7 @@
 - jaké data se berou
 - logika zpracování dat
 
-neyblo dodáno
+**nebylo dodáno**
 
 # Aktualizace dat
 
