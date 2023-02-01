@@ -6,5 +6,7 @@
 
 # Aktualizace dat
 
+Následníci se dohledávají podle cnb a MARC poli 910 $a, $x. 
+
 # Aktualizace granurality
 
