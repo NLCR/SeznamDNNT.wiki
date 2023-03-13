@@ -60,7 +60,40 @@ Definice procesu:
    },
 ```
 
-Proces prochází jednotlivé položky granularity a nastavuje stavy a licence. Pravidla pro přidělování stavů a licencí jsou zde:
+
+Proces volně navazuje na předchozí řešení, prochází jednotlivé položky granularity a přiděluje stavy a licence. Při přidělování stavů a licencí se řídí následujícími pravidly: 
+
+***
+Procedura prochazi zaznamy serialu a vicesvazkoych monografii, které obsahuji odkaz na digitalni kopii,
+pro každý odkaz dohleda všechny podrizene svazky ("monographunit" resp. "periodicalvolume") a kazdemu svazku priradi vlastní stav a licenci:
+
+* pokud je svazek verejne dostupny (tj. "policy":"public"), je pridelen stav „X“, bez ohledu na stav a licenci zaznamu a rok vydani
+
+v opacnem pripade (tj. "policy":"private")
+
+* pokud je stav zaznamu „N“, je pridelen stav „N“ bez ohledu na rok vydani
+
+* pokud je stav zaznamu „A“ a licence „DNNTO“
+  - svazkum vydanym do r. 2002 vcetne je pridelen stav „A“ a licence „DNNTO“
+  - svazkum vydanym od r. 2003 vcetne je pridelen status „A“ a licence „DNNTT“
+  - svazkum vydanym od r. 2008 (monografie) resp. 2013 (serialy) vcetne je pridelen stav „N“
+* pokud je stav zaznamu „A“ a licence „DNNTT“
+  - svazkum vydanym do r. 2007 (monografie) resp. 2012 (serialy) vcetne je pridelen status „A“ a licence „DNNTT“
+  - svazkum vydanym od r. 2008 (monografie) resp. 2013 (serialy) vcetne je pridelen stav „N“
+* pokud je stav zaznamu „PA“ a licence „DNNTO“
+  - svazkum vydanym do r. 2002 vcetne je pridelen stav „PA“ a licence „DNNTO“
+  - svazkum vydanym od r. 2003 vcetne je pridelen stav „PA“ a licence „DNNTT“
+  - svazkum vydanym od r. 2008 (monografie) resp. 2013 (serialy) vcetne je pridelen stav „N“
+* pokud je stav zaznamu „PA“ a licence „DNNTT“
+  - svazkum vydanym do r. 2007 (monografie) resp. 2012 (serialy) vcetne je pridelen stav „PA“ a licence „DNNTT“
+  - svazkum vydanym od r. 2008 (monografie) resp. 2013 (serialy) vcetne je pridelen stav „N“
+
+Rok vydani 2007 pro monografie je pevny, je dan smlouvou s Dillia, rok 2012 pro serialy je klouzavy -  pouze svazky starsi nez 10 let. Hranice
+pro licenci „DNNTO“ je také klouzava – dokumenty starsi nez 20 let
+
+Toto plati pouze pro vicesvazkove monografie a serialy, s vyjimkou periodik, která vychazeji 2x rocne a casteji. Pro takova
+periodika se licence „DNNTT“ vůbec nepouziva – ani na urovni celeho titulu, ani na urovni jednotlivych svazku.  
+
 
 
 
