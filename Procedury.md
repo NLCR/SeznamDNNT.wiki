@@ -12,8 +12,8 @@ Aktualizace dat probíhá pomocí protokolu OAI-PHM. Sklízí se databáze SKC p
    2. Pokud je záznam na sezanmu DNNT, přeberou se všechny SDNNT vlastnosti ze stávajícího záznamu (stav, kurátorský stav, granularita, historie) a aplikují se na nově updatovaný. Pak se zapíše. 
 
 2) **Delete**
-  1. Pokud je záznam mimo seznam DNNT, smaže se bez náhrady
-  2. Pokud je záznam na seznamu DNNT dohledává se pro něj následník dle polí ČČNB a pole MARC 910 $a, $x.
+   1. Pokud je záznam mimo seznam DNNT, smaže se bez náhrady
+   2. Pokud je záznam na seznamu DNNT dohledává se pro něj následník dle polí ČČNB a pole MARC 910 $a, $x.
  
 
 # Granularita
