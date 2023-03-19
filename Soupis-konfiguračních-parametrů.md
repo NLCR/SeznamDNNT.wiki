@@ -160,16 +160,34 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
 	   "content.html": true
         },
 
-        // kontrola oproti kramériům
-        // Umožní redefinovat API endpointy v případě špatně nastavených linků v SKC  
-        // Konfigurace se využívá v procesech kontroly zda je dílo veřejné kramerius_px_check  a refresh_granularities
+
+
+        // Konfigurace pouzivana v procesech, ktere se dotazuji na krameria
+        //  1 - Proces ziskani granularity  
+        //  2-  Proces generovani PXN zadosti - kontrola volnych del 
         "check_kramerius":{
-		"urls":{
-                     // Proces vždy srovnává prefix s tím co má uvedené v SKC, pokud se shodujem, nahradí patřičným endpoitem 
-		     "https://www.digitalniknihovna.cz/mzk/" :{
-			  "api":"https://kramerius.mzk.cz/search/"
-		      }
-		 }
+               "buffersize": 98, //maximalni pocet soubezne kontrolovanych del, kontrola probiha oproti Kramerius endpoint ~/search 
+
+                 urls":{
+                        // regularni vyrazy reprezentuji prefix digitalni knihovny 
+			"https?://ndk.cz/.*":{
+				"description":"Narodni digitalni knihovna NKP",  // popis digitalni knihovny 
+				"api":"https://kramerius5.nkp.cz/search",  //api endpoint 
+				"client":"https://ndk.cz/uuid/{0}", // sablona pro vyrendrovani linky do ui
+				"acronym":"nkp", // akronym pro digitalni knihovnu - odpovida zkratce uvedene v registru krameriu 
+				"sigla":"ABA000", // SIGLA svazana s digitalni knihovnou - odpovida zkratce uvedene v registru krameriu
+				"skip": false // true - pokud se ma link pri zpracovavani preskocit 
+			},"https?://kramerius.*.nkp.cz.*":{ // alternativni linky pro nkp
+				"description":"Narodni knihovna praha NKP",
+				"api":"https://kramerius5.nkp.cz/search",
+				"client":"https://ndk.cz/uuid/{0}",
+				"acronym":"nkp",
+				"sigla":"ABA000",
+				"skip": false
+			},
+                       ....
+               }
+
           },
           // Konfigurace workflow 
           "workflow" :{
