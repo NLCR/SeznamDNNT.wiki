@@ -159,6 +159,19 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
 	   "subject": "Notifikace o zmene stavu" ,
 	   "content.html": true
         },
+        
+        // Dodatecna konfigurace pro granularitu  
+        "granularity":{
+                "public_license": 1912  // Omezeni od ktereho se prirazuji stavy a licence dnnto dnntt
+                // prebirani  priznaku public/private (v K5) pro jednotlive knihovny
+		"x_state":{
+			"nkp":true,
+			"mzk":true,
+			"svkhk":true,
+			"knav":false
+		} 
+	},
+		
 
 
 
