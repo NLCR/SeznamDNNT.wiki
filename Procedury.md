@@ -67,9 +67,9 @@ Definice procesu:
 ***
 
 ### Položky v granularitě by měly obsahovat 
-   1. **Všechny položky získáné procházením příslušných titulů.** Tituly se kontrolojí s se stavem v DK a dotazují se části `monographunit` a `periodicalvolume`. Prochází se všechny odkazy v polích 856u a 911u a dotazují se do jednotlivých digitálních knihoven. Pokud má takový titul podčástí, je automaticky chápán jako `kořenový titul`. 
+   1. **Všechny položky získáné procházením příslušných titulů.** Tituly se kontrolojí s se stavem v DK a dotazují se části `monographunit` a `periodicalvolume`. Prochází se všechny odkazy v polích 856u a 911u. Pokud má takový titul podčásti, je automaticky chápán jako `kořenový titul`. 
 
->Poznámka:  Pokud je pole vedeno v poli 911u a zároveň existuje omezení definováno v poli 911r, budou v granularitě pouze ročníky definované tímto omezením:_ 
+>Poznámka:  Pokud je pole vedeno v poli 911u a zároveň existuje omezení definováno v poli 911r, budou v granularitě pouze ročníky definované tímto omezením: 
      ```
      911     |a ABA001|d zdigitalizováno|r 1968-89|u http://krameriusndk.nkp.cz/search/handle/uuid:791a9a70-73bc-11e4-b2f6-005056827e51
      ```
@@ -77,9 +77,9 @@ Granularita bude obsahovat pouze ročníky 1968 až 1989
 
 
    2. **Odkazy do DK, které byly rozpoznány jako součást granularity.** Zde se postupuje dle následujících pravidel:
-* Prochází se všechny tituly, které jsou v SKC vedeny jako vícesvazkové monografie nebo seriály. Pokud odkaz neobsahuje žádné podčásti bere se automaticky jako položka v granularitě. 
+* Prochází se všechny tituly, které jsou v SKC vedeny jako vícesvazkové monografie nebo seriály. Pokud odkaz neobsahuje žádné podčásti bere se automaticky jako položka granularity. 
 *  Pokud odkaz vede na typ `periodical` bude vždy chápán jako `kořenový titul` (tedy **nebude** položkou v granularitě)
-*  Kořenové tituly budou v aplikaci zobrazovány odděleně, v položce  **Odkazy na digitální dokument**, Položky granularity budou vždy v dialogu zobrazeném pod menu **Zobrazit granularitu**.
+*  Kořenové tituly budou v aplikaci zobrazovány odděleně v položce  **Odkazy na digitální dokument**, položky granularity budou vždy v dialogu zobrazeném pod menu **Zobrazit granularitu**.
 
 
 >Poznámka:  Vícesvazkové monografie v katalogu jsou definované polem LDR/07=m a LDR/19=a. 
