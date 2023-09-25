@@ -10,4 +10,4 @@
 - Pole 911
 	- jsou zde umístěny odkazy, pokud je známa instituce, která dokument zdigitalizovala
 	- standardně jsou zde umístěny všechny monografie (vč. vícesvazkových)
-        - seriály se v tomto poli vyskytují výjimečně
+	- seriály se v tomto poli vyskytují výjimečně
