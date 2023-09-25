@@ -6,7 +6,8 @@
 
 ## Odkazy na digitální dokumenty
 - Pole 856
-	- jsou zde standardně umístěny všechny odkazy do na zdigitalizované dokumenty v dig. knihovnách
+	- jsou zde zpravidla umístěny všechny odkazy do na zdigitalizované dokumenty v dig. knihovnách
 - Pole 911
 	- jsou zde umístěny odkazy, pokud je známa instituce, která dokument zdigitalizovala
-	- standatně jsou zde umístěny všechny monografie (vč. vícesvazkových)
+	- standardně jsou zde umístěny všechny monografie (vč. vícesvazkových)
+        - seriály se v tomto poli vyskytují výjimečně
