@@ -3,7 +3,7 @@
 - [Podporované formáty](https://sdnnt.nkp.cz/sdnnt/oai?verb=ListMetadataFormats): MARC21 (XML)
 - [Aktuální verze OAI protokolu](https://sdnnt.nkp.cz/sdnnt/oai?verb=Identify): 2.0
 - [Dokumentace k protokolu OAI-PMH](http://www.openarchives.org/OAI/openarchivesprotocol.html)
-- [Zkrácený význam jednotlivých polí v záznamu (MARC21 XML)](https://text.nkp.cz/o-knihovne/odborne-cinnosti/zpracovani-fondu/katalogizacni-politika/minimalni-zaznam-rda-marc-21-pro-textove-monograficke-zdroje)
+- [Zkrácený význam jednotlivých polí v záznamu (MARC21)](https://text.nkp.cz/o-knihovne/odborne-cinnosti/zpracovani-fondu/katalogizacni-politika/minimalni-zaznam-rda-marc-21-pro-textove-monograficke-zdroje)
 
 ## Odkazy na digitální dokumenty
 - Pole 856
