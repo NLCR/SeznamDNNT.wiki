@@ -8,10 +8,29 @@
 ## Odkazy na digitální dokumenty
 - Pole `856`
   - jsou zde zpravidla umístěny všechny odkazy na zdigitalizované dokumenty v dig. knihovnách (bez ohledu zdali je dílo seriál nebo monografie)
+```xml
+<marc:datafield tag="856" ind1="4" ind2="1">
+  <marc:subfield code="u">
+  http://krameriusndk.nkp.cz/search/handle/uuid:1fed93e0-95e1-11e2-9a08-005056827e52
+  </marc:subfield>
+  <marc:subfield code="y">Digitalizovaný dokument</marc:subfield>
+</marc:datafield>
+```
+
 - Pole `911`
   - jsou zde umístěny odkazy, pokud je známa instituce, která dokument zdigitalizovala
   - standardně jsou zde umístěny všechny monografie (vč. vícesvazkových)
   - seriály se v tomto poli vyskytují výjimečně
+
+```xml
+<marc:datafield tag="911" ind1=" " ind2=" ">
+  <marc:subfield code="a">BOA001</marc:subfield>
+  <marc:subfield code="d">zdigitalizováno</marc:subfield>
+  <marc:subfield code="u">
+  http://krameriusndk.mzk.cz/search/handle/uuid:0fc50790-cc10-11e2-b6da-005056827e52
+  </marc:subfield>
+</marc:datafield>
+```
 
 ## Příklady dotazů
 - Výpsání záznamů v setu: `https://sdnnt.nkp.cz/sdnnt/oai?verb=ListRecords&metadataPrefix=marc21&set=DK-DNNTT`
