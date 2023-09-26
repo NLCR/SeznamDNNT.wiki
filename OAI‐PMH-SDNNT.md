@@ -7,7 +7,7 @@
 
 ## Odkazy na digitální dokumenty
 - Pole `856`
-  - jsou zde zpravidla umístěny všechny odkazy na zdigitalizované dokumenty v dig. knihovnách (bez ohledu zdali je dílo seriál nebo monografie)
+  - jsou zde zpravidla umístěny všechny odkazy na zdigitalizované dokumenty v digitálních knihovnách (bez ohledu zdali je dílo seriál nebo monografie)
 ```xml
 <marc:datafield tag="856" ind1="4" ind2="1">
   <marc:subfield code="u">
@@ -19,7 +19,7 @@
 
 - Pole `911`
   - jsou zde umístěny odkazy, pokud je známa instituce, která dokument zdigitalizovala
-  - standardně jsou zde umístěny všechny monografie (vč. vícesvazkových)
+  - standardně jsou zde umístěny všechny monografie (včetně vícesvazkových)
   - seriály se v tomto poli vyskytují výjimečně
 
 ```xml
