@@ -6,7 +6,7 @@
 - [Význam vybraných polí v záznamu (MARC21)](https://text.nkp.cz/o-knihovne/odborne-cinnosti/zpracovani-fondu/katalogizacni-politika/minimalni-zaznam-rda-marc-21-pro-textove-monograficke-zdroje)
 
 ## Odkazy na digitální dokumenty
-- Pole `856`
+- [Pole `856`](https://www.caslin.cz/caslin/spoluprace/jak-prispivat-do-sk-cr/dodavani-dat/informace-k-polim-856-a-956)
   - jsou zde zpravidla umístěny všechny odkazy na zdigitalizované dokumenty v digitálních knihovnách (bez ohledu zdali je dílo seriál nebo monografie)
 ```xml
 <marc:datafield tag="856" ind1="4" ind2="1">
@@ -17,7 +17,7 @@
 </marc:datafield>
 ```
 
-- Pole `911`
+- [Pole `911`](https://www.caslin.cz/caslin/spoluprace/jak-prispivat-do-sk-cr/standardy/spravny-zapis-udaju-v-poli-910-a-v-poli-911)
   - jsou zde umístěny odkazy, pokud je známa instituce, která dokument zdigitalizovala
   - standardně jsou zde umístěny všechny monografie (včetně vícesvazkových)
   - seriály se v tomto poli vyskytují výjimečně
