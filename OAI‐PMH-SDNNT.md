@@ -6,9 +6,9 @@
 - [Zkrácený význam jednotlivých polí v záznamu (MARC21)](https://text.nkp.cz/o-knihovne/odborne-cinnosti/zpracovani-fondu/katalogizacni-politika/minimalni-zaznam-rda-marc-21-pro-textove-monograficke-zdroje)
 
 ## Odkazy na digitální dokumenty
-- Pole 856
+- Pole `856`
   - jsou zde zpravidla umístěny všechny odkazy na zdigitalizované dokumenty v dig. knihovnách (bez ohledu zdali je dílo seriál nebo monografie)
-- Pole 911
+- Pole `911`
   - jsou zde umístěny odkazy, pokud je známa instituce, která dokument zdigitalizovala
   - standardně jsou zde umístěny všechny monografie (vč. vícesvazkových)
   - seriály se v tomto poli vyskytují výjimečně
