@@ -1,13 +1,19 @@
-- endpoint: `https://sdnnt-test.nkp.cz/sdnnt/oai?`
-- [aktuální seznam poskytovaných setů](https://sdnnt-test.nkp.cz/sdnnt/oai?verb=ListSets)
-- [podporované formáty](https://sdnnt-test.nkp.cz/sdnnt/oai?verb=ListMetadataFormats): MARC21 (XML)
-- [aktuální verze OAI protokolu](https://sdnnt.nkp.cz/sdnnt/oai?verb=Identify): 2.0
+- Endpoint: `https://sdnnt-test.nkp.cz/sdnnt/oai?`
+- [Aktuální seznam poskytovaných setů](https://sdnnt-test.nkp.cz/sdnnt/oai?verb=ListSets)
+- [Podporované formáty](https://sdnnt-test.nkp.cz/sdnnt/oai?verb=ListMetadataFormats): MARC21 (XML)
+- [Aktuální verze OAI protokolu](https://sdnnt.nkp.cz/sdnnt/oai?verb=Identify): 2.0
+- [Dokumentace k protokolu OAI-PMH](http://www.openarchives.org/OAI/openarchivesprotocol.html)
 
 
 ## Odkazy na digitální dokumenty
 - Pole 856
-	- jsou zde zpravidla umístěny všechny odkazy do na zdigitalizované dokumenty v dig. knihovnách
+  - jsou zde zpravidla umístěny všechny odkazy do na zdigitalizované dokumenty v dig. knihovnách
 - Pole 911
-	- jsou zde umístěny odkazy, pokud je známa instituce, která dokument zdigitalizovala
-	- standardně jsou zde umístěny všechny monografie (vč. vícesvazkových)
-	- seriály se v tomto poli vyskytují výjimečně
+  - jsou zde umístěny odkazy, pokud je známa instituce, která dokument zdigitalizovala
+  - standardně jsou zde umístěny všechny monografie (vč. vícesvazkových)
+  - seriály se v tomto poli vyskytují výjimečně
+
+## Příklady dotazů
+- Výpsání záznamů v setu: `https://sdnnt.nkp.cz/sdnnt/oai?verb=ListRecords&metadataPrefix=marc21&set=DK-DNNTT`
+- Procházení setu: `https://sdnnt.nkp.cz/sdnnt/oai?verb=ListRecords&metadataPrefix=marc21&set=SDNNT-ALL&resumptionToken=AoJ99Nn6hYIDPwFvYWk6YWxlcGgtbmtwLmN6OlNLQzAxLTAwMTAxOTAzOA`
+  - token je k nalezení vždy na konci jedné odpovědi (jedné iterace) v tagu `<resumptionToken></resumptionToken>`
