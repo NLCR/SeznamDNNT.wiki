@@ -1,4 +1,4 @@
-- Endpoint: `https://sdnnt-test.nkp.cz/sdnnt/oai?`
+- Endpoint: `https://sdnnt.nkp.cz/sdnnt/oai?`
 - [Aktuální seznam poskytovaných setů](https://sdnnt.nkp.cz/sdnnt/oai?verb=ListSets)
 - [Podporované formáty](https://sdnnt.nkp.cz/sdnnt/oai?verb=ListMetadataFormats): MARC21 (XML)
 - [Aktuální verze OAI protokolu](https://sdnnt.nkp.cz/sdnnt/oai?verb=Identify): 2.0
