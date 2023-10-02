@@ -5,7 +5,7 @@
 - [Dokumentace k protokolu OAI-PMH](http://www.openarchives.org/OAI/openarchivesprotocol.html)
 - [Významy vybraných polí v záznamu: monografie, seriály (MARC21)](https://text.nkp.cz/o-knihovne/odborne-cinnosti/zpracovani-fondu/katalogizacni-politika/minimalni-doporucene-zaznamy-rda-marc-21)
 
-## Odkazy na digitální dokumenty
+## Metadata záznamu: Odkazy na digitální dokumenty
 - [Pole `856`](https://www.caslin.cz/caslin/spoluprace/jak-prispivat-do-sk-cr/dodavani-dat/informace-k-polim-856-a-956)
   - jsou zde zpravidla umístěny všechny odkazy na zdigitalizované dokumenty v digitálních knihovnách (bez ohledu zdali je dílo seriál nebo monografie)
 ```xml
