@@ -32,7 +32,7 @@
 </marc:datafield>
 ```
 
-## Příklady sklízení dat
+## Příklady dotazů 
 - Výpsání záznamů v setu: `https://sdnnt.nkp.cz/sdnnt/oai?verb=ListRecords&metadataPrefix=marc21&set=DK-DNNTT`
 - Procházení setu (záznamy jsou stránkovány a jednotlivé stránky se prochází pomocí tokenu): `https://sdnnt.nkp.cz/sdnnt/oai?verb=ListRecords&metadataPrefix=marc21&set=SDNNT-ALL&resumptionToken=AoJ99Nn6hYIDPwFvYWk6YWxlcGgtbmtwLmN6OlNLQzAxLTAwMTAxOTAzOA`
   - token je k nalezení vždy na konci jedné odpovědi v tagu `<resumptionToken></resumptionToken>`
