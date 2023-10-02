@@ -3,7 +3,7 @@
 - [Podporované formáty](https://sdnnt.nkp.cz/sdnnt/oai?verb=ListMetadataFormats): MARC21 (XML)
 - [Aktuální verze OAI protokolu](https://sdnnt.nkp.cz/sdnnt/oai?verb=Identify): 2.0
 - [Dokumentace k protokolu OAI-PMH](http://www.openarchives.org/OAI/openarchivesprotocol.html)
-- [Význam vybraných polí v záznamu: monografie, seriály (MARC21)](https://text.nkp.cz/o-knihovne/odborne-cinnosti/zpracovani-fondu/katalogizacni-politika/minimalni-doporucene-zaznamy-rda-marc-21)
+- [Významy vybraných polí v záznamu: monografie, seriály (MARC21)](https://text.nkp.cz/o-knihovne/odborne-cinnosti/zpracovani-fondu/katalogizacni-politika/minimalni-doporucene-zaznamy-rda-marc-21)
 
 ## Odkazy na digitální dokumenty
 - [Pole `856`](https://www.caslin.cz/caslin/spoluprace/jak-prispivat-do-sk-cr/dodavani-dat/informace-k-polim-856-a-956)
