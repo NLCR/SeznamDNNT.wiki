@@ -33,6 +33,7 @@
 ```
 
 ## Příklady dotazů 
+- Vypsání jednoho záznamu: `https://sdnnt.nkp.cz/sdnnt/oai?verb=GetRecord&identifier=sdnnt.nkp.cz:63dde7f32dfb09e310b6304a08005ff2&metadataPrefix=marc21`
 - Výpsání záznamů v setu: `https://sdnnt.nkp.cz/sdnnt/oai?verb=ListRecords&metadataPrefix=marc21&set=DK-DNNTT`
 - Procházení setu (záznamy jsou stránkovány a jednotlivé stránky se prochází pomocí tokenu): `https://sdnnt.nkp.cz/sdnnt/oai?verb=ListRecords&metadataPrefix=marc21&set=SDNNT-ALL&resumptionToken=AoJ99Nn6hYIDPwFvYWk6YWxlcGgtbmtwLmN6OlNLQzAxLTAwMTAxOTAzOA`
   - token je k nalezení vždy na konci jedné odpovědi v tagu `<resumptionToken></resumptionToken>`
