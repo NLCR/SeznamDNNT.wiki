@@ -31,7 +31,7 @@
   </marc:subfield>
 </marc:datafield>
 ```
-- Pole 956
+- Pole `956`
   - jsou zde umístěny odkazy na jednotlivá čísla periodik nebo na jednotlivé svazky monografií
 
 ```xml
