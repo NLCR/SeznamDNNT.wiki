@@ -11,7 +11,7 @@
 ```xml
 <marc:datafield tag="856" ind1="4" ind2="1">
   <marc:subfield code="u">
-  http://krameriusndk.nkp.cz/search/handle/uuid:1fed93e0-95e1-11e2-9a08-005056827e52
+    http://krameriusndk.nkp.cz/search/handle/uuid:1fed93e0-95e1-11e2-9a08-005056827e52
   </marc:subfield>
   <marc:subfield code="y">Digitalizovaný dokument</marc:subfield>
 </marc:datafield>
@@ -27,7 +27,7 @@
   <marc:subfield code="a">BOA001</marc:subfield>
   <marc:subfield code="d">zdigitalizováno</marc:subfield>
   <marc:subfield code="u">
-  http://krameriusndk.mzk.cz/search/handle/uuid:0fc50790-cc10-11e2-b6da-005056827e52
+    http://krameriusndk.mzk.cz/search/handle/uuid:0fc50790-cc10-11e2-b6da-005056827e52
   </marc:subfield>
 </marc:datafield>
 ```
