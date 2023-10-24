@@ -31,6 +31,19 @@
   </marc:subfield>
 </marc:datafield>
 ```
+- Pole 956
+  - jsou zde umístěny odkazy na jednotlivá čísla periodik nebo na jednotlivé svazky monografií
+
+```xml
+<marc:datafield tag="956" ind1=" " ind2=" ">
+  <marc:subfield code="u">
+    https://www.digitalniknihovna.cz/mzk/uuid/uuid:58e870e0-cf12-11e9-b075-5ef3fc9bb22f
+  </marc:subfield>
+  <marc:subfield code="9">["A"]</marc:subfield>
+  <marc:subfield code="x">20</marc:subfield>
+  <marc:subfield code="y">1969-1970</marc:subfield>
+</marc:datafield>
+```
 
 ## Příklady dotazů 
 - Vypsání jednoho záznamu: `https://sdnnt.nkp.cz/sdnnt/oai?verb=GetRecord&identifier=sdnnt.nkp.cz:63dde7f32dfb09e310b6304a08005ff2&metadataPrefix=marc21`
