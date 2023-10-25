@@ -374,6 +374,24 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                                  "state":"A"   // zmeni stav
                            }
                     },
+                    
+                    // Importni proces - nové záznamy 
+                    "euipo_iocp": {
+                           "type": "euipo_iocp",
+                            cron": "quartzpattern", 
+                            "results": {
+                                  "folder": "/data/euipo" // kde se mají data uložit
+                            }
+                    },
+
+                    // Update proces - změny, které je nutné provést v EUIPO
+                    "euipo_uocp": {
+                            "type": "euipo_uocp",
+                            "cron": "quartzpattern"
+                    },
+
+
+
                    // Notifikace pro den   
 	           "notifikace_den": {
                          "logger":"logger_name",  // Jméno loggeru 
