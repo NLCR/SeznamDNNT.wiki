@@ -384,7 +384,7 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                             }
                     },
 
-                    // Update proces - změny, které je nutné provést v EUIPO
+                    // Update proces - změny, které je nutné provést v EUIPO OoC
                     "euipo_uocp": {
                             "type": "euipo_uocp",
                             "cron": "quartzpattern"
