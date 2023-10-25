@@ -347,11 +347,11 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                          "type": "skc_4",
                          "cron": "quartz_pattern",
                          "results":{
-                                        "SKC_1": "request" | "state",
-                                        "SKC_2": "request" | "state",
-                                        "SKC_3": "request" | "state",
+                                        "SKC_1": "request"  | "state",
+                                        "SKC_2": "request"  | "state",
+                                        "SKC_3": "request"  | "state",
                                         "SKC_4a": "request" | "state",
-                                        "SKC_4b": "request | "state""
+                                        "SKC_4b": "request" | "state"
                          }
                   },
 
@@ -377,8 +377,8 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                     
                     // Importni proces - nové záznamy 
                     "euipo_iocp": {
-                           "type": "euipo_iocp",
-                            cron": "quartzpattern", 
+                            "type": "euipo_iocp",
+                            "cron": "quartzpattern", 
                             "results": {
                                   "folder": "/data/euipo" // kde se mají data uložit
                             }
