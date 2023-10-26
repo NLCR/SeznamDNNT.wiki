@@ -110,4 +110,23 @@ Dx,nenalezen,SKC_4b,DXN,Následnícký záznam se nenašel (vznikne později)
 
 ## Volná díla
 ![SDNNT_stavy-Volná díla drawio](https://user-images.githubusercontent.com/78028909/186859186-47dad4ac-52be-47ad-b5c9-d4f14ea9ce55.svg)
- 
+
+## `PX`
+- vzniká na základě procedury
+```js
+"jobs": {
+	"automaticke_vyrazovani": {
+			"type":"date_px_check",
+			"logger": "auto_vyrazeni_dle_data",
+			"cron": "quartz cron",
+			"iteration":{
+					"date_range":"[* TO 1912]",
+					"states":["A","PA","NL"],
+					"fmt":"BK"
+			},
+			"results":{
+					"state":"PX"
+			}
+	}
+}
+```
