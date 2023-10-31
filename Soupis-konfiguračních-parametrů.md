@@ -378,9 +378,13 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                     // Importni proces - nové záznamy 
                     "euipo_iocp": {
                             "type": "euipo_iocp",
-                            "cron": "quartzpattern", 
+                            "cron": "quartzpattern",
+                            "iteration":{
+                                    "maxbkyear":2023,  // maximalni rok pokud se ho podarilo naparsovat - jedna se o cislo 
+                                    "nonparsabledates":[ "1.*", "200.*"] // regularni vyrazy pokud datum neni definovany cislem
+                            }
                             "results": {
-                                  "folder": "/data/euipo" // kde se mají data uložit
+                                    "folder": "/data/euipo" // kde se mají data uložit
                             }
                     },
 
