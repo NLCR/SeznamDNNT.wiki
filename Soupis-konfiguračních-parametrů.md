@@ -374,7 +374,7 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                                  "state":"A"   // zmeni stav
                            }
                     },
-                    
+                 
                     // Importni proces - nové záznamy 
                     "euipo_iocp": {
                             "type": "euipo_iocp",
@@ -387,7 +387,6 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                                     "folder": "/data/euipo" // kde se mají data uložit
                             }
                     },
-
                     // Update proces - změny, které je nutné provést v EUIPO OoC
                     "euipo_uocp": {
                             "type": "euipo_uocp",
