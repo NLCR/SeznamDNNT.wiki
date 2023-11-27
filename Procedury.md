@@ -35,7 +35,7 @@ Definince procesu:
 Při načítání je možno rovněž získávat informace o tom, zda je titul vedený pod příznakem **public**. Akceptace příznaků je možno konfigurovat následovně:
 
 ```javascript
-
+"server": {
   "granularity":{
 	"x_state":{
 	     "nkp":true,  //prebirani priznaku z nkp
@@ -43,7 +43,7 @@ Při načítání je možno rovněž získávat informace o tom, zda je titul ve
 	     "svkhk":true,
 	     "knav":false
 	} 
-}
+}}
 ```
 
 Zapojené knihovny lze řídít následující standardní konfigurací pro zapojené knihovny. Definice je vidět zde: 
