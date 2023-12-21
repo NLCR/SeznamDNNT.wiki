@@ -182,7 +182,7 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
 
 		"dnntt_dnntt":2002           // rozhodny rok pro pridelovani licence dnntt, pro záznam s licencí DNNTT
 	   },
-	   "x_state":{                       // kontrola volných děl z dig. knihoven
+	   "x_state":{                       // prebirani priznaku public/private (v K5) pro jednotlive knihovny
 		"nkp":true,
 		"mzk":true,
 		"svkhk":true,
