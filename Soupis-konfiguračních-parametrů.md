@@ -163,26 +163,26 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
         // Dodatecna konfigurace pro granularitu  
         "granularity":{
 	   "public_license": 1912  //od verejneho roku jsou pridelovany licence
-	   "se":{
-		"p": {
-			"dnnto_dnnto":2012  // Rozhodny rok pro pridelovani licence dnnto  - pouze prava periodika 
+	   "se":{                            // současně se rozdělení děl na: p/np řídí dle MARC 321
+		"p": {                       // pravá periodika, vychází 2x ročně
+			"dnnto_dnnto":2012   // rozhodny rok pro pridelovani licence dnnto  - pouze prava periodika, pro záznam s licencí DNNTO 
 		},
-		"np":{
-			"dnnto_dnnto":2002,  //Rozhodny rok pro pridelovani licence dnnto - pouze neprava periodika
-			"dnnto_dnntt":2007, // Rozhodny rok pro pridelovani licence dnntt - pouze neprava periodika
-			"dnnto_dnntt_enabled":true, // priznak, ktery rozhoduje zda ma pridelovat dnntt licence
+		"np":{                       // nepravá periodika, vychází 2x ročně
+			"dnnto_dnnto":2002,  // rozhodny rok pro pridelovani licence dnnto - pouze neprava periodika, pro záznam s licencí DNNTO 
+			"dnnto_dnntt":2007,  // rozhodny rok pro pridelovani licence dnntt - pouze neprava periodik, pro záznam s licencí DNNTO 
+			"dnnto_dnntt_enabled":true, // priznak, ktery rozhoduje zda ma pridelovat dnntt licence, pro záznam s licencí DNNTO 
 					
-			"dnntt_dnntt": 2007 //Rozhodny prok pro pridelovani licence dnntt pokud titul ma licenci dnttt
+			"dnntt_dnntt": 2007 //Rozhodny prok pro pridelovani licence dnntt pokud titul ma licenci dnttt, pro záznam s licencí DNNTT
 		}
 	   },
 	   "bk":{
-		"dnnto_dnnto":2002, //Rozhodny rok pro pridelovani licence dnnto
-		"dnnto_dnntt":2007,   //Rozhodny rok pro pridelovani licence dnntt
-		"dnnto_dnntt_enabled":true,  //Priznak, zda se ma pridelovat licence dnntt
+		"dnnto_dnnto":2002,          // rozhodny rok pro pridelovani licence dnnto, pro záznam s licencí DNNTO
+		"dnnto_dnntt":2007,          // rozhodny rok pro pridelovani licence dnntt, pro záznam s licencí DNNTO
+		"dnnto_dnntt_enabled":true,  // priznak, zda se ma pridelovat licence dnntt, pro záznam s licencí DNNTO
 
-		"dnntt_dnntt":2002 //Rozhodny rok pro pridelovani licence dnntt
+		"dnntt_dnntt":2002           // rozhodny rok pro pridelovani licence dnntt, pro záznam s licencí DNNTT
 	   },
-	   "x_state":{
+	   "x_state":{                       // kontrola volných děl z dig. knihoven
 		"nkp":true,
 		"mzk":true,
 		"svkhk":true,
