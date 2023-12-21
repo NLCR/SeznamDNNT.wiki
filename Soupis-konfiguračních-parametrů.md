@@ -164,10 +164,10 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
         "granularity":{
 	   "public_license": 1912            // od verejneho roku jsou pridelovany licence
 	   "se":{                            // aktuálně se rozdělení děl na: p/np řídí dle pole: 310 (MARC) 
-		"p": {                       // pravá periodika, vychází 2x ročně
+		"p": {                       // pravá periodika = vychází 1x ročně nebo nepravidelně
 			"dnnto_dnnto":2012   // rozhodny rok pro pridelovani licence dnnto  - pouze prava periodika, pro záznam s licencí DNNTO 
 		},
-		"np":{                       // nepravá periodika, vychází 2x ročně
+		"np":{                       // nepravá periodika = vychází 2x ročně nebo víc
 			"dnnto_dnnto":2002,  // rozhodny rok pro pridelovani licence dnnto - pouze neprava periodika, pro záznam s licencí DNNTO 
 			"dnnto_dnntt":2007,  // rozhodny rok pro pridelovani licence dnntt - pouze neprava periodik, pro záznam s licencí DNNTO 
 			"dnnto_dnntt_enabled":true,  // priznak, ktery rozhoduje zda ma pridelovat dnntt licence, pro záznam s licencí DNNTO 
