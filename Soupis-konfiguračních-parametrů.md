@@ -163,7 +163,7 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
         // Dodatecna konfigurace pro granularitu  
         "granularity":{
 	   "public_license": 1912            // od verejneho roku jsou pridelovany licence
-	   "se":{                            // současně se rozdělení děl na: p/np řídí dle MARC 321
+	   "se":{                            // současně se rozdělení děl na: p/np řídí dle MARC 310
 		"p": {                       // pravá periodika, vychází 2x ročně
 			"dnnto_dnnto":2012   // rozhodny rok pro pridelovani licence dnnto  - pouze prava periodika, pro záznam s licencí DNNTO 
 		},
