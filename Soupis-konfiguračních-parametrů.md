@@ -162,7 +162,7 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
         
         // Dodatecna konfigurace pro granularitu  
         "granularity":{
-	  "public_license": 1912,  //od verejneho roku jsou pridelovany licence
+	   "public_license": 1912  //od verejneho roku jsou pridelovany licence
 	   "se":{
 		"p": {
 			"dnnto_dnnto":2012  // Rozhodny rok pro pridelovani licence dnnto  - pouze prava periodika 
