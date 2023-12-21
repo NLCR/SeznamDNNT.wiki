@@ -170,9 +170,9 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
 		"np":{                       // nepravá periodika, vychází 2x ročně
 			"dnnto_dnnto":2002,  // rozhodny rok pro pridelovani licence dnnto - pouze neprava periodika, pro záznam s licencí DNNTO 
 			"dnnto_dnntt":2007,  // rozhodny rok pro pridelovani licence dnntt - pouze neprava periodik, pro záznam s licencí DNNTO 
-			"dnnto_dnntt_enabled":true, // priznak, ktery rozhoduje zda ma pridelovat dnntt licence, pro záznam s licencí DNNTO 
+			"dnnto_dnntt_enabled":true,  // priznak, ktery rozhoduje zda ma pridelovat dnntt licence, pro záznam s licencí DNNTO 
 					
-			"dnntt_dnntt": 2007 //Rozhodny prok pro pridelovani licence dnntt pokud titul ma licenci dnttt, pro záznam s licencí DNNTT
+			"dnntt_dnntt": 2007  //Rozhodny prok pro pridelovani licence dnntt pokud titul ma licenci dnttt, pro záznam s licencí DNNTT
 		}
 	   },
 	   "bk":{
