@@ -162,15 +162,34 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
         
         // Dodatecna konfigurace pro granularitu  
         "granularity":{
-                "public_license": 1912  // Omezeni od ktereho se prirazuji stavy a licence dnnto dnntt
-                // prebirani  priznaku public/private (v K5) pro jednotlive knihovny
-		"x_state":{
-			"nkp":true,
-			"mzk":true,
-			"svkhk":true,
-			"knav":false
-		} 
-	},
+	  "public_license": 1912,  //od verejneho roku jsou pridelovany licence
+	   "se":{
+		"p": {
+			"dnnto_dnnto":2012  // Rozhodny rok pro pridelovani licence dnnto  - pouze prava periodika 
+		},
+		"np":{
+			"dnnto_dnnto":2002,  //Rozhodny rok pro pridelovani licence dnnto - pouze neprava periodika
+			"dnnto_dnntt":2007, // Rozhodny rok pro pridelovani licence dnntt - pouze neprava periodika
+			"dnnto_dnntt_enabled":true, // priznak, ktery rozhoduje zda ma pridelovat dnntt licence
+					
+			"dnntt_dnntt": 2007 //Rozhodny prok pro pridelovani licence dnntt pokud titul ma licenci dnttt
+		}
+	   },
+	   "bk":{
+		    "dnnto_dnnto":2002, //Rozhodny rok pro pridelovani licence dnnto
+		    "dnnto_dnntt":2007,   //Rozhodny rok pro pridelovani licence dnntt
+		    "dnnto_dnntt_enabled":true,  //Priznak, zda se ma pridelovat licence dnntt
+
+		    "dnntt_dnntt":2002 //Rozhodny rok pro pridelovani licence dnntt
+	   },
+	   "x_state":{
+		"nkp":true,
+		"mzk":true,
+		"svkhk":true,
+		"knav":false
+	   } 
+        },
+
 		
 
 
