@@ -176,11 +176,11 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
 		}
 	   },
 	   "bk":{
-		    "dnnto_dnnto":2002, //Rozhodny rok pro pridelovani licence dnnto
-		    "dnnto_dnntt":2007,   //Rozhodny rok pro pridelovani licence dnntt
-		    "dnnto_dnntt_enabled":true,  //Priznak, zda se ma pridelovat licence dnntt
+		"dnnto_dnnto":2002, //Rozhodny rok pro pridelovani licence dnnto
+		"dnnto_dnntt":2007,   //Rozhodny rok pro pridelovani licence dnntt
+		"dnnto_dnntt_enabled":true,  //Priznak, zda se ma pridelovat licence dnntt
 
-		    "dnntt_dnntt":2002 //Rozhodny rok pro pridelovani licence dnntt
+		"dnntt_dnntt":2002 //Rozhodny rok pro pridelovani licence dnntt
 	   },
 	   "x_state":{
 		"nkp":true,
@@ -189,8 +189,6 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
 		"knav":false
 	   } 
         },
-
-		
 
 
 
