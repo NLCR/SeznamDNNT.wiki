@@ -410,6 +410,34 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                             "cron": "quartzpattern"
                     },
 
+                   // Příklad hromadných posunů stavu a licencí
+	           // Dokumenty pro vyrazeni - formát BK 		
+ 	           // Vytvoření výběru (výber se objeví na webu aplikace pro kontrolu)
+                   "OznaceniPosunStavu2023_BK_N": {
+	                    "type": "curator_action",
+	                    "cron": "quartz_pattern",
+	                    "iteration":{
+			            "filters":[  "fmt:BK",  "date1_int:[2004 TO *]",  "kuratorstav:(A OR PA)", "license:dnntt"]
+                             },
+	                    "results":{
+			            "action":"set",
+			            "name":"PosunStavu2023/N"
+		            }
+	            },
+
+                    // Posun stavů pro vytvořený výběr
+                    "PosunutiStavu2023_N":{
+	                    "type": "setstate_curator_action",
+	                    "cron": "quartzpattern",
+	                    "iteration":{
+			            "name":"PosunStavu2023/N"
+	                    },
+	                    "results":{
+			            "curatorstate":"N"
+			            // nebo "license": "dnnto"
+	                    }
+	             },
+
 
 
                    // Notifikace pro den   
