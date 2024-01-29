@@ -424,7 +424,6 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
 			            "name":"PosunStavu2023/N"
 		            }
 	            },
-
                     // Posun stavů pro vytvořený výběr
                     "PosunutiStavu2023_N":{
 	                    "type": "setstate_curator_action",
