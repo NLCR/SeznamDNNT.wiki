@@ -36,14 +36,33 @@ Při načítání je možno rovněž získávat informace o tom, zda je titul ve
 
 ```javascript
 "server": {
-  "granularity":{
-	"x_state":{
-	     "nkp":true,  //prebirani priznaku z nkp
-	     "mzk":true,
-	     "svkhk":true,
-	     "knav":false
-	} 
-}}
+	"granularity": {
+		"public_license": 1912, //od verejneho roku jsou pridelovany licence
+		"se": {
+			"p": { // prava periodika 
+				"dnnto_dnnto": 2012 // Rozhodny rok pro pridelovani licence dnnto  - pouze prava periodika 
+			},
+			"np": { // nepravá periodika 
+				"dnnto_dnnto": 2002, //Rozhodny rok pro pridelovani licence dnnto - pouze neprava periodika
+				"dnnto_dnntt": 2007, // Rozhodny rok pro pridelovani licence dnntt - pouze neprava periodika
+				"dnnto_dnntt_enabled": true, // priznak, ktery rozhoduje zda ma pridelovat dnntt licence
+				"dnntt_dnntt": 2007 //Rozhodny prok pro pridelovani licence dnntt pokud titul ma licenci dnttt
+			}
+		},
+		"bk": {
+			"dnnto_dnnto": 2002, //Rozhodny rok pro pridelovani licence dnnto
+			"dnnto_dnntt": 2007, //Rozhodny rok pro pridelovani licence dnntt
+			"dnnto_dnntt_enabled": true, //Priznak, zda se ma pridelovat licence dnntt
+			"dnntt_dnntt": 2002 //Rozhodny rok pro pridelovani licence dnntt
+		},
+		"x_state": {
+			"nkp": true,
+			"mzk": true,
+			"svkhk": true,
+			"knav": false
+		},
+	}
+}
 ```
 
 Zapojené knihovny lze řídít následující standardní konfigurací pro zapojené knihovny. Definice je vidět zde: 
