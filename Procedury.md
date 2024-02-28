@@ -26,17 +26,18 @@ Definince procesu:
 
 ```javascript
 "jobs": {
-"check_granularity": {
-     "type": "refresh_granularities",
-     "logger":"refresh_granularities",
-     "cron": "0 09 19 * * ? *"
-},
+     "check_granularity": {
+          "type": "refresh_granularities",
+          "logger":"refresh_granularities",
+          "cron": "0 09 19 * * ? *"
+     },
 
-"nastav_granularitu": {
-     "type": "setstates_granularities",
-     "logger": "set_granularity",
-     "cron": "0 48 10 ? *  MON,TUE,WED,THU,FRI *",
-},
+     "nastav_granularitu": {
+          "type": "setstates_granularities",
+          "logger": "set_granularity",
+          "cron": "0 48 10 ? *  MON,TUE,WED,THU,FRI *",
+     }
+}
 ```
 
 Při načítání je možno rovněž získávat informace o tom, zda je titul vedený pod příznakem **public**. Akceptace příznaků je možno konfigurovat následovně:
