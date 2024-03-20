@@ -42,6 +42,7 @@ Definince procesu:
 
 Při načítání je možno rovněž získávat informace o tom, zda je titul vedený pod příznakem **public**. Akceptace příznaků je možno konfigurovat následovně:
 
+Periodicita u seriálů se kontroluje dle pole `008`, `pozice 19`, kde se očekává 'r
 ```javascript
 "server": {
 	"granularity": {
