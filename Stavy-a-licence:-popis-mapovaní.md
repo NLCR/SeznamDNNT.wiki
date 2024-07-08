@@ -62,7 +62,7 @@ Lhůty CSV
 Lhůta, Délka
 lhůta 0, termín 1.3 nebo 1.9 (podle toho co je blíž)
 lhůta 1, 6 měsíců
-lhůta 2, 28 dní
+lhůta 2, 15 dní
 lhůta 3, 5 pracovních dní
 lhůta 4, 18 měsíců
 lhůta 5, 5 pracovních dní
