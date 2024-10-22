@@ -46,9 +46,16 @@
 </marc:datafield>
 ```
 
-### Historie stavu díla `992`
+### Historie stavu díla (pole `992`)
 
 ```xml
+<marc:datafield tag="992" ind1=" " ind2=" ">
+  <marc:subfield code="s">PA</marc:subfield>
+  <marc:subfield code="a">20220901</marc:subfield>
+  <marc:subfield code="b">uzivatel1</marc:subfield>
+  <marc:subfield code="k"/>
+  <marc:subfield code="l">dnnto</marc:subfield>
+</marc:datafield>
 <marc:datafield tag="992" ind1=" " ind2=" ">
   <marc:subfield code="s">N</marc:subfield>
   <marc:subfield code="a">20220905</marc:subfield>
