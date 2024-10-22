@@ -5,7 +5,8 @@
 - [Dokumentace k protokolu OAI-PMH](http://www.openarchives.org/OAI/openarchivesprotocol.html)
 - [Významy vybraných polí v záznamu: monografie, seriály (MARC21)](https://text.nkp.cz/o-knihovne/odborne-cinnosti/zpracovani-fondu/katalogizacni-politika/minimalni-doporucene-zaznamy-rda-marc-21)
 
-## Data v záznamu: odkazy na digitální dokumenty
+## Data v záznamu
+### Odkazy na digitální dokumenty
 - [Pole `856`](https://www.caslin.cz/caslin/spoluprace/jak-prispivat-do-sk-cr/dodavani-dat/informace-k-polim-856-a-956)
   - jsou zde zpravidla umístěny všechny odkazy na zdigitalizované dokumenty v digitálních knihovnách (bez ohledu zdali je dílo seriál nebo monografie)
 ```xml
@@ -44,6 +45,18 @@
   <marc:subfield code="y">1969-1970</marc:subfield>
 </marc:datafield>
 ```
+
+### Historie stavu díla `992`
+
+```xml
+<marc:datafield tag="992" ind1=" " ind2=" ">
+  <marc:subfield code="s">N</marc:subfield>
+  <marc:subfield code="a">20220905</marc:subfield>
+  <marc:subfield code="b">Kurator-DC</marc:subfield>
+  <marc:subfield code="k">Dostupné</marc:subfield>
+</marc:datafield>
+```
+
 
 ## Příklady dotazů 
 - Vypsání jednoho záznamu: `https://sdnnt.nkp.cz/sdnnt/oai?verb=GetRecord&identifier=sdnnt.nkp.cz:63dde7f32dfb09e310b6304a08005ff2&metadataPrefix=marc21`
