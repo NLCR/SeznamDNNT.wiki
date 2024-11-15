@@ -372,6 +372,7 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                          }
                   },
 
+                  // KONTROLA ZÁZNAMŮ V KRAMERIÍCH - VARIANTY
                   // Krameriové kontrola záznamů - stavy
 		  "krameriove_kontrola_zaznamu_zmena_stavu":{
 			"type":"kramerius_px_check",
