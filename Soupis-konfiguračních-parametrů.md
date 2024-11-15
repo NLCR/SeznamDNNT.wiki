@@ -372,19 +372,45 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                          }
                   },
 
-                  // Kontextová informace z krameria
+                  // Kontextová informace z krameria - stavy
+		  "krameriove_kontrola_zaznamu_states":{
+			"type":"kramerius_px_check",
+			"logger":"krameriove_kontrola_px_check",        // Jméno loggeru 
+				"cron":"<quartz pattern>",
+				"iteration":{                           // Blok iterace, umožňuje definovat přes co se bude iterovat při kontrole  
+					"states":["A","PA","NL", "PX"], // Stavy pres ktere se ma iterovat
+					"data":"granularity"
+				},
+				"results":{                             // Blok pro výstup - umožňuje definovat výstupní akci
+					"ctx": true                     // Doplni kontextovou informaci
+				}
+		  },
+                  // Kontextová informace z krameria - bez stavy, časové rozmezí
+                  "krameriove_kontrola_zaznamu_dates":{
+                        "type":"kramerius_px_check",
+                        "logger":"krameriove_kontrola_px_check",        
+                         "cron":"<quartz pattern>",
+                                "iteration":{
+                                        "date_range":"[1800 TO 1945]",  // Filtr pro rozsah let
+                                        "disabled_states":true,         // Zkoumananá data nemají žádný dntstav
+                                        "fqoperator":"AND",             // Operátor mezi jednotlivými filtry
+                                        "data":"live"                   // Nebere data z granularity, připojuje se na živé instance
+                                },
+                                "results":{
+                                        "ctx": true
+                                }
+                        },
+
+
 		  "krameriove_kontextova_informace": {
-                         "logger":"logger_name",  // Jméno loggeru 
-                         "type":"kramerius_px_check",
-                          "cron": "quartz_pattern",
-                           // Blok iterace, umožňuje definovat přes co se bude iterovat při kontrole  
-                           "iteration": {
-                                 // Rozsah let pres ktery se ma iterovat
-                                 "date_range": "[* TO 2020]",
-                                 // stavy pres ktere se ma iterovat
+                         "logger":"logger_name",                        // Jméno loggeru 
+                         "type":"kramerius_px_check",                   
+                         "cron": "quartz_pattern",
+                         "iteration": {                                 // Blok iterace, umožňuje definovat přes co se bude iterovat při kontrole
+                                 "date_range": "[* TO 2020]",           // Rozsah let pres ktery se ma iterovat
                                  "states":["A","PA"],
  
-                            },
+                          },
                            // Blok pro výstup - umožňuje definovat výstupní akci  
                            "results": {
                                  "ctx": true,  // doplni kontextovou informaci
