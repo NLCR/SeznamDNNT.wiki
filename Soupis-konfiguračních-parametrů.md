@@ -327,14 +327,14 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                          "logger":"logger_name",  // Jméno loggeru 
 			 "type": "workflow",
                           // Qartz pattern - http://www.quartz-scheduler.org/documentation/quartz-2.3.0/tutorials/crontrigger.html#format
-			 "cron": "quartz_pattern"
+			 "cron": "<quartz pattern>"
 		  },
 
 
                   // kontrola typu a mista vydani
                   "parovaní_kontrola_typu": {
                                 "type": "skc_type_check",
-                                "cron": "quartz_pattern",
+                                "cron": "<quartz pattern>",
                                 "logger": "update_kontrola",
                                 "results":{
                                         "SKC_1": "request" | "state",
@@ -349,20 +349,20 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
 		 "kontrola_granularity": {
 			type": "refresh_granularities",
 			"logger":"refresh_granularities",
-			"cron": "quartz_pattern"
+			"cron": "<quartz pattern>"
 		 },
                   // Nastavenení stavů, dplňuje pouze ty části granularity u kterých není vyplněný stav 
 		 "kontrola_granularity": {
 			type": "setstates_granularities",
 			"logger":"setstates_granularities",
-			"cron": "quartz_pattern"
+			"cron": "<quartz pattern>"
 		 },
 
 		  // Prochazeni pripadu SKC_4 a nachazeni nasledniku
 	          SKC_4:{
                          "logger":"logger_name",  // Jméno loggeru 
                          "type": "skc_4",
-                         "cron": "quartz_pattern",
+                         "cron": "<quartz pattern>",
                          "results":{
                                         "SKC_1": "request"  | "state",
                                         "SKC_2": "request"  | "state",
@@ -372,7 +372,7 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                          }
                   },
 
-                  // Kontextová informace z krameria - stavy
+                  // Krameriové kontrola záznamů - stavy
 		  "krameriove_kontrola_zaznamu_states":{
 			"type":"kramerius_px_check",
 			"logger":"krameriove_kontrola_px_check",        // Jméno loggeru 
@@ -382,11 +382,27 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
 					"data":"granularity"
 				},
 				"results":{                             // Blok pro výstup - umožňuje definovat výstupní akci
-					"ctx": true                     // Doplni kontextovou informaci
+					"ctx": true,                    // Doplni kontextovou informaci
+                                        "state":"A"                     // změní stav
 				}
 		  },
-                  // Kontextová informace z krameria - bez stavy, časové rozmezí
-                  "krameriove_kontrola_zaznamu_dates":{
+		  "krameriove_kontextova_informace": {
+                         "logger":"logger_name",                        // Jméno loggeru 
+                         "type":"kramerius_px_check",                   
+                         "cron": "<quartz pattern>",
+                         "iteration": {                                 // Blok iterace, umožňuje definovat přes co se bude iterovat při kontrole
+                                 "date_range": "[* TO 2020]",           // Rozsah let pres ktery se ma iterovat
+                                 "states":["A","PA"]
+ 
+                          },
+                          // Blok pro výstup - umožňuje definovat výstupní akci  
+                          "results": {
+                                 "ctx": true,  // doplni kontextovou informaci
+                               
+                          }
+                   },
+                   // Kontextová informace z krameria - bez stavy, časové rozmezí
+                   "krameriove_kontrola_zaznamu_dates":{
                         "type":"kramerius_px_check",
                         "logger":"krameriove_kontrola_px_check",        
                          "cron":"<quartz pattern>",
@@ -399,29 +415,28 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                                 "results":{
                                         "ctx": true
                                 }
-                        },
-
-
-		  "krameriove_kontextova_informace": {
-                         "logger":"logger_name",                        // Jméno loggeru 
-                         "type":"kramerius_px_check",                   
-                         "cron": "quartz_pattern",
-                         "iteration": {                                 // Blok iterace, umožňuje definovat přes co se bude iterovat při kontrole
-                                 "date_range": "[* TO 2020]",           // Rozsah let pres ktery se ma iterovat
-                                 "states":["A","PA"],
- 
-                          },
-                           // Blok pro výstup - umožňuje definovat výstupní akci  
-                           "results": {
-                                 "ctx": true,  // doplni kontextovou informaci
-                                 "state":"A"   // zmeni stav
-                           }
+                   },
+                   // Kontrola záznamů v Krameriích - vytvoří PXN
+                   "krameriove_kontrola_zaznamu":{
+                                "type":"kramerius_px_check",
+                                "logger":"krameriove_kontrola_px_check",
+                                "cron":"<quartz pattern>",
+                                "iteration":{
+                                        "states":["A","PA","NL", "PX"]
+                                },
+                                "results":{
+                                        "request":{
+                                                "items":60,              // Počet děl v žádosti 
+                                                "type":"PXN"             // Vytvoří PXN žádost
+                                        }
+                                }
                     },
+
                  
                     // Importni proces - nové záznamy 
                     "euipo_iocp": {
                             "type": "euipo_iocp",
-                            "cron": "quartzpattern",
+                            "cron": "<quartz pattern>",
                             "iteration":{
                                     "maxbkyear":2023,  // maximalni rok pokud se ho podarilo naparsovat - jedna se o cislo 
                                     "nonparsabledates":[ "1.*", "200.*"] // regularni vyrazy pokud datum neni definovany cislem
@@ -433,7 +448,7 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                     // Update proces - změny, které je nutné provést v EUIPO OoC
                     "euipo_uocp": {
                             "type": "euipo_uocp",
-                            "cron": "quartzpattern"
+                            "cron": "<quartz pattern>"
                     },
 
                    // Příklad hromadných posunů stavu a licencí
@@ -441,7 +456,7 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
  	           // Vytvoření výběru (výber se objeví na webu aplikace pro kontrolu)
                    "OznaceniPosunStavu2023_BK_N": {
 	                    "type": "curator_action",
-	                    "cron": "quartz_pattern",
+	                    "cron": "<quartz pattern>",
 	                    "iteration":{
 			            "filters":[  "fmt:BK",  "date1_int:[2004 TO *]",  "kuratorstav:(A OR PA)", "license:dnntt"]
                              },
@@ -453,7 +468,7 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                     // Posun stavů pro vytvořený výběr
                     "PosunutiStavu2023_N":{
 	                    "type": "setstate_curator_action",
-	                    "cron": "quartzpattern",
+	                    "cron": "<quartz pattern>",
 	                    "iteration":{
 			            "name":"PosunStavu2023/N"
 	                    },
@@ -470,21 +485,21 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                          "logger":"logger_name",  // Jméno loggeru 
 			"type": "notifications",
 			"interval": "den",
-			"cron": "quartz_pattern"
+			"cron": "<quartz pattern>"
 		   },
                    // Notifikace pro tyden   
 		   "notifikace_tyden": {
                          "logger":"logger_name",  // Jméno loggeru 
 			"type": "notifications",
 			 "interval": "tyden",
-			  "cron": "quartz_pattern"
+			  "cron": "<quartz pattern>"
 		   },
                    // Notifikace mesic
 		   "notifikace_mesic": {
                          "logger":"logger_name",  // Jméno loggeru 
 			  "type": "notifications",
 			  "interval": "mesic",
-			  "cron": "quartz_pattern"
+			  "cron": "<quartz pattern>"
 			}
 		  }
 
