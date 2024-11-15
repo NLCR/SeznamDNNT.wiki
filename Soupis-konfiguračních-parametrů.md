@@ -373,7 +373,7 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                   },
 
                   // Krameriové kontrola záznamů - stavy
-		  "krameriove_kontrola_zaznamu_states":{
+		  "krameriove_kontrola_zaznamu_zmena_stavu":{
 			"type":"kramerius_px_check",
 			"logger":"krameriove_kontrola_px_check",        // Jméno loggeru 
 				"cron":"<quartz pattern>",
@@ -386,6 +386,7 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                                         "state":"A"                     // změní stav
 				}
 		  },
+                  // Kontextová informace z krameria - bez stavy, časové rozmezí
 		  "krameriove_kontextova_informace": {
                          "logger":"logger_name",                        // Jméno loggeru 
                          "type":"kramerius_px_check",                   
@@ -397,7 +398,7 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                           },
                           // Blok pro výstup - umožňuje definovat výstupní akci  
                           "results": {
-                                 "ctx": true,  // doplni kontextovou informaci
+                                 "ctx": true,                           // Doplní kontextovou informaci
                                
                           }
                    },
@@ -438,11 +439,11 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
                             "type": "euipo_iocp",
                             "cron": "<quartz pattern>",
                             "iteration":{
-                                    "maxbkyear":2023,  // maximalni rok pokud se ho podarilo naparsovat - jedna se o cislo 
-                                    "nonparsabledates":[ "1.*", "200.*"] // regularni vyrazy pokud datum neni definovany cislem
+                                    "maxbkyear":2023,                    // Maximalni rok pokud se ho podarilo naparsovat - jedna se o cislo 
+                                    "nonparsabledates":[ "1.*", "200.*"] // Regularni vyrazy pokud datum neni definovany cislem
                             },
                             "results": {
-                                    "folder": "/data/euipo" // kde se mají data uložit
+                                    "folder": "/data/euipo"              // Kde se mají data uložit
                             }
                     },
                     // Update proces - změny, které je nutné provést v EUIPO OoC
@@ -458,7 +459,7 @@ Pro aplikaci existuje jeden konfigurační soubor umístěný v adresáři `~.sd
 	                    "type": "curator_action",
 	                    "cron": "<quartz pattern>",
 	                    "iteration":{
-			            "filters":[  "fmt:BK",  "date1_int:[2004 TO *]",  "kuratorstav:(A OR PA)", "license:dnntt"]
+			            "filters":["fmt:BK",  "date1_int:[2004 TO *]",  "kuratorstav:(A OR PA)", "license:dnntt"]
                              },
 	                    "results":{
 			            "action":"set",
