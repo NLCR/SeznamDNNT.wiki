@@ -45,7 +45,7 @@ Při načítání je možno rovněž získávat informace o tom, zda je titul ve
 Periodicita u seriálů se kontroluje dle pole `008`, `pozice 19`, kde se očekává 'r
 ```javascript
 "server": {
-	"granularity": {
+	"granularity": {                                     // Pro přidání gran. musí být povolena knihovna v check_kramerius.urls
 		"public_license": 1912,                      // Od tohoto roku jsou přidělovány licence
 		"se": {                                      // Pravá/nepravá periodika = dle frekvence vydávání, uvedeno v MARC poli 008 - 19 pozice
 			"p": {                               // Pravá periodika (19 - r) = periodikum vychází 2 krát nebo více za 1 rok
