@@ -48,10 +48,10 @@ Periodicita u seriálů se kontroluje dle pole `008`, `pozice 19`, kde se oček�
 	"granularity": {
 		"public_license": 1912,                      // Od tohoto roku jsou přidělovány licence
 		"se": {                                      // Pravá/nepravá periodika = dle frekvence vydávání, uvedeno v MARC poli 008 - 19 pozice
-			"p": {                               // Pravá periodika = periodikum vychází 2 krat nebo více za 1 rok
+			"p": {                               // Pravá periodika (19 - r) = periodikum vychází 2 krát nebo více za 1 rok
 				"dnnto_dnnto": 2012          // Rozhodny rok pro přidělování licence dnnto  - pouze pravá periodika 
 			},
-			"np": {                              // Nepravá periodika = periodikum vychází 1 krát nebo méne za 1 rok
+			"np": {                              // Nepravá periodika = periodikum vychází 1 krát za 1 rok nebo méně 
 				"dnnto_dnnto": 2002,         // Rozhodný rok pro přidělování licence dnnto - pouze nepravá periodika
 				"dnnto_dnntt": 2007,         // Rozhodný rok pro přidělování licence dnntt - pouze nepravá periodika
 				"dnnto_dnntt_enabled": true, // Příznak, ktery rozhoduje zda ma pridelovat dnntt licence
@@ -65,7 +65,7 @@ Periodicita u seriálů se kontroluje dle pole `008`, `pozice 19`, kde se oček�
 			"dnntt_dnntt": 2002                  // Rozhodný rok pro pridelovani licence dnntt
 		},
 		"x_state": {                                 // Přiděluje stav X (volné dílo), stav kontroluje v uvedených knihovnách
-			"nkp": true,
+			"nkp": true,                         // Rozpor licencí v DK (NK x MZK) se stejnými pidy: Pokud u totožného díla dojde ke sporu licencí v DK - private vs public, tak je vždy v granularitě přiřazen stav A/PA/NL a licence DNNTO/DNNTT.
 			"mzk": true,
 			"svkhk": true,
 			"knav": false
