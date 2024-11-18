@@ -46,25 +46,25 @@ Periodicita u seriálů se kontroluje dle pole `008`, `pozice 19`, kde se oček�
 ```javascript
 "server": {
 	"granularity": {
-		"public_license": 1912, //od verejneho roku jsou pridelovany licence
+		"public_license": 1912,                      // Od tohoto roku jsou přidělováný licence
 		"se": {
-			"p": { // prava periodika 
-				"dnnto_dnnto": 2012 // Rozhodny rok pro pridelovani licence dnnto  - pouze prava periodika 
+			"p": {                               // Pravá periodika = periodikum vychází 2 krat nebo více za 1 rok
+				"dnnto_dnnto": 2012          // Rozhodny rok pro přidělování licence dnnto  - pouze pravá periodika 
 			},
-			"np": { // nepravá periodika 
-				"dnnto_dnnto": 2002, //Rozhodny rok pro pridelovani licence dnnto - pouze neprava periodika
-				"dnnto_dnntt": 2007, // Rozhodny rok pro pridelovani licence dnntt - pouze neprava periodika
-				"dnnto_dnntt_enabled": true, // priznak, ktery rozhoduje zda ma pridelovat dnntt licence
-				"dnntt_dnntt": 2007 //Rozhodny prok pro pridelovani licence dnntt pokud titul ma licenci dnttt
-			}
+			"np": {                              // Nepravá periodika = periodikum vychází 1 krát nebo méne za 1 rok
+				"dnnto_dnnto": 2002,         // Rozhodný rok pro přidělování licence dnnto - pouze nepravá periodika
+				"dnnto_dnntt": 2007,         // Rozhodný rok pro přidělování licence dnntt - pouze nepravá periodika
+				"dnnto_dnntt_enabled": true, // Příznak, ktery rozhoduje zda ma pridelovat dnntt licence
+				"dnntt_dnntt": 2007          // Rozhodný prok pro pridelovani licence dnntt pokud titul ma licenci dnttt
+			} 
 		},
 		"bk": {
-			"dnnto_dnnto": 2002, //Rozhodny rok pro pridelovani licence dnnto
-			"dnnto_dnntt": 2007, //Rozhodny rok pro pridelovani licence dnntt
-			"dnnto_dnntt_enabled": true, //Priznak, zda se ma pridelovat licence dnntt
-			"dnntt_dnntt": 2002 //Rozhodny rok pro pridelovani licence dnntt
+			"dnnto_dnnto": 2002,                 // Rozhodný rok pro přidělování licence dnnto
+			"dnnto_dnntt": 2007,                 // Rozhodný rok pro pridelovani licence dnntt
+			"dnnto_dnntt_enabled": true,         // Příznak, zda se ma pridelovat licence dnntt
+			"dnntt_dnntt": 2002                  // Rozhodný rok pro pridelovani licence dnntt
 		},
-		"x_state": {
+		"x_state": { 
 			"nkp": true,
 			"mzk": true,
 			"svkhk": true,
