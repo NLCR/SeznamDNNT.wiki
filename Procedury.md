@@ -54,15 +54,15 @@ Periodicita u seriálů se kontroluje dle pole `008`, `pozice 19`, kde se oček�
 			"np": {                              // Nepravá periodika = periodikum vychází 1 krát za 1 rok nebo méně 
 				"dnnto_dnnto": 2002,         // Rozhodný rok pro přidělování licence dnnto - pouze nepravá periodika
 				"dnnto_dnntt": 2007,         // Rozhodný rok pro přidělování licence dnntt - pouze nepravá periodika
-				"dnnto_dnntt_enabled": true, // Příznak, ktery rozhoduje zda ma pridelovat dnntt licence
-				"dnntt_dnntt": 2007          // Rozhodný prok pro pridelovani licence dnntt pokud titul ma licenci dnttt
+				"dnnto_dnntt_enabled": true, // Příznak, ktery rozhoduje zda má být přidělena dnntt licence
+				"dnntt_dnntt": 2007          // Rozhodný prok pro přeidělování licence dnntt pokud titul má licenci dnntt
 			} 
 		},
 		"bk": {
 			"dnnto_dnnto": 2002,                 // Rozhodný rok pro přidělování licence dnnto
 			"dnnto_dnntt": 2007,                 // Rozhodný rok pro pridelovani licence dnntt
-			"dnnto_dnntt_enabled": true,         // Příznak, zda se ma pridelovat licence dnntt
-			"dnntt_dnntt": 2002                  // Rozhodný rok pro pridelovani licence dnntt
+			"dnnto_dnntt_enabled": true,         // Příznak, zda se ma přidělovat licence dnntt
+			"dnntt_dnntt": 2002                  // Rozhodný rok pro přidělování licence dnntt
 		},
 		"x_state": {                                 // Přiděluje stav X (volné dílo), stav kontroluje v uvedených knihovnách
 			"nkp": true,                         // NK, MZK - Rozpor licencí v DK (NK x MZK) se stejnými pidy: Pokud u totožného díla dojde ke sporu licencí v DK - private vs public, tak je vždy v granularitě přiřazen stav A/PA/NL a licence DNNTO/DNNTT.
