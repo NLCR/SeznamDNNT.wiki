@@ -65,7 +65,7 @@ Periodicita u seriálů se kontroluje dle pole `008`, `pozice 19`, kde se oček�
 			"dnntt_dnntt": 2002                  // Rozhodný rok pro přidělování licence dnntt
 		},
 		"x_state": {                                 // Přiděluje stav X (volné dílo), stav kontroluje v uvedených knihovnách
-			"nkp": true,                         // NK, MZK - Rozpor licencí v DK (NK x MZK) se stejnými pidy: Pokud u totožného díla dojde ke sporu licencí v DK - private vs public, tak je vždy v granularitě přiřazen stav A/PA/NL a licence DNNTO/DNNTT.
+			"nkp": true,                         // Rozpor licencí v DK se stejnými pidy: Pokud u totožného díla dojde ke sporu licencí v DK - private vs public, tak je vždy v granularitě přiřazen stav A/PA/NL a licence DNNTO/DNNTT. Nejčastěji - MZKxNDK
 			"mzk": true,
 			"svkhk": true,
 			"knav": false
