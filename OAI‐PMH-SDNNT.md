@@ -3,7 +3,8 @@
 - [Podporované formáty](https://sdnnt.nkp.cz/sdnnt/oai?verb=ListMetadataFormats): MARC21 (XML), Dilia
 - [Aktuální verze OAI protokolu](https://sdnnt.nkp.cz/sdnnt/oai?verb=Identify): 2.0
 - [Dokumentace k protokolu OAI-PMH](http://www.openarchives.org/OAI/openarchivesprotocol.html)
-- [Významy vybraných polí v záznamu: monografie, seriály (MARC21)](https://text.nkp.cz/o-knihovne/odborne-cinnosti/zpracovani-fondu/katalogizacni-politika/minimalni-doporucene-zaznamy-rda-marc-21)
+- [Významy vybraných polí v záznamu: monografie, seriály (MARC21)](https://ipk.nkp.cz/odborne-cinnosti/katalogizacni-politika/minimalni-doporucene-zaznamy-rda-marc-21-1)
+<!-- nefunkční odkaz nový web https://text.nkp.cz/o-knihovne/odborne-cinnosti/zpracovani-fondu/katalogizacni-politika/minimalni-doporucene-zaznamy-rda-marc-21 -->
 
 ## Data v záznamu
 ### Odkazy na digitální dokumenty
