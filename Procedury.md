@@ -155,10 +155,9 @@ Proces volně navazuje na předchozí řešení. Procedura z předchozího řeš
 
 > Toto plati pouze pro vicesvazkove monografie a serialy, s vyjimkou periodik, která vychazeji 2x rocne a casteji. Pro takova
 > periodika se licence „DNNTT“ vůbec nepouziva – ani na urovni celeho titulu, ani na urovni jednotlivych svazku.  
-
-
-
-
-
+>
+> U stejného díla v různých partnerských knihovnách se nastavuje stav v granularitě následovně:
+>  - má-li dílo stejné uuid napřič dig. knihovnami, tak v případe dvou stavů X, A je nastaveno A
+>  - má-li dílo rozdílné uuid napříč dig. knihovnami, zůstavá stav jimi přidělený
 
  
